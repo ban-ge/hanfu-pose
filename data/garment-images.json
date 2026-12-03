@@ -1,0 +1,6602 @@
+{
+  "width": 900,
+  "height": 1600,
+  "items": [
+    {
+      "id": "C001",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C001/front.png"
+      },
+      "name": "汉风·绕襟日常长衣",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "赭红长衣 · 深色宽缘",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-HAN-001"
+    },
+    {
+      "id": "C002",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C002-garment-only/front.png"
+      },
+      "name": "唐风女式·半臂对襟外衫与长裙",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "桃粉半臂与长裙、米白内领、珊瑚红开襟边与系带",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-001"
+    },
+    {
+      "id": "C003",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C003/front.png"
+      },
+      "name": "明风女式·立领对襟长袄与褶裙",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 立领对襟长袄与褶裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常袄裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-MING-001"
+    },
+    {
+      "id": "C004",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C004/front.png"
+      },
+      "name": "汉风·宽袖交领长袍",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深蓝长袍 · 浅棕镶边",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-002"
+    },
+    {
+      "id": "C005",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C005/front.png"
+      },
+      "name": "明风男式·交领大袖长袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 交领大袖长袍 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-MING-002"
+    },
+    {
+      "id": "C006",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C006/front.png"
+      },
+      "name": "汉风·短襦与长裙",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "素色短衣 · 深绿长裙 · 搭配深紫布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-003"
+    },
+    {
+      "id": "C007",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C007/front.png"
+      },
+      "name": "明风女式·交领短衫与褶裙",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 交领短衫与褶裙 · 搭配深蓝布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常袄裙",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-MING-003"
+    },
+    {
+      "id": "C008",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C008/front.png"
+      },
+      "name": "通用男式·交领劳动短衣与直裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "明"
+      ],
+      "summary": "纯服装 · 交领劳动短衣与直裤 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短衣工作装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-GEN-001"
+    },
+    {
+      "id": "C009",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C009/front.png"
+      },
+      "name": "汉风·薄罩衫叠裙（创作款）",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "天水蓝薄罩衫、桃花粉内裙、淡杏腰带，纱袖边缘透出粉裙。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "春"
+      ],
+      "display_code": "C-HAN-004"
+    },
+    {
+      "id": "C010",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C010/front.png"
+      },
+      "name": "汉风·长襦叠穿衫裙",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "秋季题材 · AI 原创设计",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-HAN-005"
+    },
+    {
+      "id": "C011",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C011-recrop/front.png"
+      },
+      "name": "汉风·保暖长襦与裙",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "冬季题材 · AI 原创设计 · 搭配深红布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-006"
+    },
+    {
+      "id": "C012",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C012/front.png"
+      },
+      "name": "汉风·宽袖长衣叠穿",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "春季题材 · AI 原创设计",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-HAN-007"
+    },
+    {
+      "id": "C013",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C013-recrop/front.png"
+      },
+      "name": "汉风·保暖长衣叠穿",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "冬季题材 · AI 原创设计 · 搭配深色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-008"
+    },
+    {
+      "id": "C014",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C014-garment-only/front.png"
+      },
+      "name": "唐风女式·短对襟大袖裙装",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "浅青绿短对襟大袖、翠绿长裙、金黄束带与米白布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-002"
+    },
+    {
+      "id": "C015",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C015-garment-only/front.png"
+      },
+      "name": "唐风女式·长外套叠穿裙装",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 长外套叠穿裙装 · 搭配深红布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-003"
+    },
+    {
+      "id": "C016",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C016/front.png"
+      },
+      "name": "明风女式·保暖长袄与裙",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 保暖长袄与裙 · 搭配深蓝布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常袄裙",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-MING-004"
+    },
+    {
+      "id": "C017",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C017/front.png"
+      },
+      "name": "明风男式·窄袖长袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 窄袖长袍 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长袍",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-MING-005"
+    },
+    {
+      "id": "C018",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C018/front.png"
+      },
+      "name": "明风男式·保暖交领长袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 保暖交领长袍 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长袍",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-MING-006"
+    },
+    {
+      "id": "C019",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C019-song-pure/front.png"
+      },
+      "name": "通用女式·侧系短衫与褶裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元"
+      ],
+      "summary": "水青短衫、浅杏褶裙，石绿侧系带。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-GEN-002"
+    },
+    {
+      "id": "C020",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C020-song-pure/front.png"
+      },
+      "name": "通用男式·束腰短衫与收脚宽裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元"
+      ],
+      "summary": "纯服装 · 束腰短衫与收脚宽裤 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短衣工作装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-GEN-003"
+    },
+    {
+      "id": "C021",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C021-song-pure/front.png"
+      },
+      "name": "宋风女式·深青红缘翟纹长礼服（影视参考）",
+      "era": "宋",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 深青红缘翟纹长礼服（影视参考） · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-001"
+    },
+    {
+      "id": "C022",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C022-song-pure/front.png"
+      },
+      "name": "宋风男式·圆领宽袖公服袍（创作款）",
+      "era": "宋",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领宽袖公服袍（创作款） · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-SONG-002"
+    },
+    {
+      "id": "C023",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C023-song-pure/front.png"
+      },
+      "name": "宋风男式·束腕行旅短装（创作款）",
+      "era": "宋",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 束腕行旅短装（创作款） · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅短装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-SONG-003"
+    },
+    {
+      "id": "C024",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C024-song-pure/front.png"
+      },
+      "name": "宋风女式·背心叠穿衫裙",
+      "era": "宋",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "杏白背心、海棠红内衫、橘色裙身，枣红系带。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-SONG-004"
+    },
+    {
+      "id": "C025",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C025-song-pure/front.png"
+      },
+      "name": "宋风女式·对襟长衫与裙",
+      "era": "宋",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "浅青瓷色对襟长衫、茜红长裙、杏白内领。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "对襟长衫裙装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-SONG-005"
+    },
+    {
+      "id": "C026",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C026-song-pure/front.png"
+      },
+      "name": "宋风男式·绗缝保暖长衣与裤",
+      "era": "宋",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 绗缝保暖长衣与裤 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短衣工作装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-006"
+    },
+    {
+      "id": "C027",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C027-garment-only/front.png"
+      },
+      "name": "唐风男式·短圆领工作衣",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短圆领工作衣 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短衣工作装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-004"
+    },
+    {
+      "id": "C028",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C028-garment-only/front.png"
+      },
+      "name": "唐风男式·纹饰宽袖礼袍",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 纹饰宽袖礼袍 · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-005"
+    },
+    {
+      "id": "C029",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C029-song-pure/front.png"
+      },
+      "name": "宋风男式·开襟层叠宫廷袍（创作款）",
+      "era": "宋",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 开襟层叠宫廷袍（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春"
+      ],
+      "display_code": "C-SONG-007"
+    },
+    {
+      "id": "C030",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C030-ming-pure/front.png"
+      },
+      "name": "明风男式·开襟层叠宫廷袍（创作款）",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 开襟层叠宫廷袍（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-MING-007"
+    },
+    {
+      "id": "C031",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C031-song-pure/front.png"
+      },
+      "name": "宋风男式·圆领宽袖宫廷袍（创作款）",
+      "era": "宋",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领宽袖宫廷袍（创作款） · 搭配深色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-SONG-008"
+    },
+    {
+      "id": "C032",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C032-ming-pure/front.png"
+      },
+      "name": "明风男式·圆领团纹宫廷袍（创作款）",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领团纹宫廷袍（创作款） · 影视配色参考 · 搭配黑色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷常服",
+      "season_scope": null,
+      "seasons": [
+        "夏",
+        "冬"
+      ],
+      "display_code": "C-MING-008"
+    },
+    {
+      "id": "C033",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C033-garment-only/front.png"
+      },
+      "name": "唐风女式·宫廷礼仪长裙",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 宫廷礼仪长裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-006"
+    },
+    {
+      "id": "C034",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C034-garment-only/front.png"
+      },
+      "name": "唐风女式·礼仪长披风裙装",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 礼仪长披风裙装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-007"
+    },
+    {
+      "id": "C035",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C035-garment-only/front.png"
+      },
+      "name": "唐风女式·长外衫披帛裙装",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "朱红长外衫、深青绿内裙、红纱披帛与金色绣纹",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-008"
+    },
+    {
+      "id": "C036",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C036-garment-only/front.png"
+      },
+      "name": "唐风男式·紫色层叠缘饰礼袍（创作款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 层叠缘饰礼袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-009"
+    },
+    {
+      "id": "C037",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C037-garment-only/front.png"
+      },
+      "name": "唐风女式·轻罩衫叠穿",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "淡青白轻罩衫、嫩黄绿裙、黄绿缘饰与橄榄绿束带",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-010"
+    },
+    {
+      "id": "C038",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C038-garment-only/front.png"
+      },
+      "name": "唐风女式·高腰衫裙",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 高腰衫裙 · 搭配米白布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-TANG-011"
+    },
+    {
+      "id": "C039",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C039-garment-only/front.png"
+      },
+      "name": "唐风女式·中长对襟外衫",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "鹅黄中长对襟外衫、杏黄长裙、草绿镶边与米白布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-012"
+    },
+    {
+      "id": "C040",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C040-garment-only/front.png"
+      },
+      "name": "唐风女式·朴素长披风裙装",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "浅翠绿长披风、米白缘边、桃粉衫裙与珊瑚红系带",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-013"
+    },
+    {
+      "id": "C041",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C041-garment-only/front.png"
+      },
+      "name": "唐风男式·紫色圆领宽袖长袍（创作款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "紫色圆领宽袖长袍 · 影视配色参考 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-014"
+    },
+    {
+      "id": "C042",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C042-garment-only/front.png"
+      },
+      "name": "唐风男式·肩甲重甲装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 肩甲重甲装 · 搭配深棕靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅重甲",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-015"
+    },
+    {
+      "id": "C043",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C043-garment-only/front.png"
+      },
+      "name": "唐风男式·短袖轻甲装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短袖轻甲装 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅轻甲",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-016"
+    },
+    {
+      "id": "C044",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C044-garment-only/front.png"
+      },
+      "name": "唐风男式·披风甲衣",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 披风甲衣 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅轻甲",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-017"
+    },
+    {
+      "id": "C045",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C045-garment-only/front.png"
+      },
+      "name": "唐风男式·护臂窄袖装备装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 护臂窄袖装备装 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "护卫装备",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-018"
+    },
+    {
+      "id": "C046",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C046-garment-only/front.png"
+      },
+      "name": "唐风男式·长半袖罩衫叠穿",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 长半袖罩衫叠穿 · 搭配浅蓝布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-019"
+    },
+    {
+      "id": "C047",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C047-garment-only/front.png"
+      },
+      "name": "唐风男式·短半袖外搭劳动服",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短半袖外搭劳动服 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短罩衫劳动装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-TANG-020"
+    },
+    {
+      "id": "C048",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C048-garment-only/front.png"
+      },
+      "name": "唐风男式·半袖罩衫与绑腿裤装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 半袖罩衫与绑腿裤装 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短罩衫劳动装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-TANG-021"
+    },
+    {
+      "id": "C049",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C049-garment-only/front.png"
+      },
+      "name": "唐风男式·腰围裙工作装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 腰围裙工作装 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "围裙劳作装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-022"
+    },
+    {
+      "id": "C050",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C050-garment-only/front.png"
+      },
+      "name": "唐风男式·胸围裙工作装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 胸围裙工作装 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "围裙劳作装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-023"
+    },
+    {
+      "id": "C051",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C051-garment-only/front.png"
+      },
+      "name": "唐风男式·长外套便服",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 长外套便服 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衣便服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-024"
+    },
+    {
+      "id": "C052",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C052-garment-only-v2/front.png"
+      },
+      "name": "唐风男式·宽袖缘饰道袍",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 宽袖缘饰道袍 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "道教衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-TANG-025"
+    },
+    {
+      "id": "C053",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C053-garment-only/front.png"
+      },
+      "name": "唐风女式·交领衫裙裤",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 交领衫裙裤 · 搭配灰蓝布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "交领衫裙裤",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-TANG-026"
+    },
+    {
+      "id": "C054",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C054-garment-only/front.png"
+      },
+      "name": "唐风男式·彩饰长外衫叠穿",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 彩饰长外衫叠穿",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-027"
+    },
+    {
+      "id": "C055",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C055-garment-only/front.png"
+      },
+      "name": "唐风女式·短半臂披帛演出款",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短半臂披帛演出款 · 搭配珊瑚红布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-028"
+    },
+    {
+      "id": "C056",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C056-garment-only/front.png"
+      },
+      "name": "唐风女式·中长半臂演出叠穿",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 中长半臂演出叠穿 · 搭配深红布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-029"
+    },
+    {
+      "id": "C057",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C057-garment-only/front.png"
+      },
+      "name": "唐风男式·毛领长披风长装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 毛领长披风长装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衣便服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-030"
+    },
+    {
+      "id": "C058",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C058-garment-only/front.png"
+      },
+      "name": "唐风女式·朴素交领襦裙",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 朴素交领襦裙 · 搭配蓝色布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-031"
+    },
+    {
+      "id": "C059",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C059-garment-only/front.png"
+      },
+      "name": "唐风儿童男春季外衣",
+      "era": "唐",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 唐风儿童男春季外衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "春"
+      ],
+      "display_code": "C-TANG-032"
+    },
+    {
+      "id": "C060",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C060-garment-only/front.png"
+      },
+      "name": "唐风儿童男夏季外衣",
+      "era": "唐",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 唐风儿童男夏季外衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-033"
+    },
+    {
+      "id": "C061",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C061-garment-only/front.png"
+      },
+      "name": "唐风儿童男秋季外衣",
+      "era": "唐",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 唐风儿童男秋季外衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-TANG-034"
+    },
+    {
+      "id": "C062",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C062-garment-only/front.png"
+      },
+      "name": "唐风儿童男冬季外衣",
+      "era": "唐",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 唐风儿童男冬季外衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-035"
+    },
+    {
+      "id": "C063",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C063-garment-only/front.png"
+      },
+      "name": "唐风儿童女春季外衣",
+      "era": "唐",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 唐风儿童女春季外衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-036"
+    },
+    {
+      "id": "C064",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C064-garment-only/front.png"
+      },
+      "name": "唐风儿童女冬季外衣",
+      "era": "唐",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 唐风儿童女冬季外衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-037"
+    },
+    {
+      "id": "C065",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C065-garment-only/front.png"
+      },
+      "name": "唐风男式·单层中长袍",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 单层中长袍 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅长装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-TANG-038"
+    },
+    {
+      "id": "C066",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C066-garment-only/front.png"
+      },
+      "name": "唐风男式·背心叠穿长装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 背心叠穿长装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅长装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-039"
+    },
+    {
+      "id": "C067",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C067-garment-only/front.png"
+      },
+      "name": "唐风男式·短披肩保暖长装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短披肩保暖长装 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅长装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-040"
+    },
+    {
+      "id": "C068",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C068-garment-only/front.png"
+      },
+      "name": "唐风男式·单层窄袖短装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 单层窄袖短装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅短装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-041"
+    },
+    {
+      "id": "C069",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C069-garment-only/front.png"
+      },
+      "name": "唐风男式·短背心叠穿裤装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短背心叠穿裤装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅短装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-042"
+    },
+    {
+      "id": "C070",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C070-garment-only/front.png"
+      },
+      "name": "唐风男式·毡护肩短袄裤装",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 毡护肩短袄裤装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅短装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-043"
+    },
+    {
+      "id": "C071",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C071-garment-only/front.png"
+      },
+      "name": "唐风男式·大袖层叠法会衣（创作款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "佛教僧人 · 纯服装 · 大袖层叠法会衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "法会礼仪僧衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-TANG-044"
+    },
+    {
+      "id": "C072",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C072-completion-v2/front.png"
+      },
+      "name": "唐风男式·圆领日常长袍",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹层圆领长袍 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "圆领日常长袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-045"
+    },
+    {
+      "id": "C073",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C073-completion-v2/front.png"
+      },
+      "name": "唐风男式·厚缘圆领保暖长袍（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚缘圆领保暖长袍 · 搭配深棕软靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "圆领日常长袍",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-046"
+    },
+    {
+      "id": "C074",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C074-completion/front.png"
+      },
+      "name": "唐风男式·厚袄圆领工作裤装（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚袄圆领工作裤装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短衣工作装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-047"
+    },
+    {
+      "id": "C075",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C075-completion/front.png"
+      },
+      "name": "唐风男式·轻层宽袖宫廷礼袍（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "象牙白夏款宽袖礼袍、赭金缘饰与朱红下裳",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-048"
+    },
+    {
+      "id": "C076",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C076-completion/front.png"
+      },
+      "name": "唐风男式·厚衬宽袖宫廷礼袍（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "墨色冬款厚衬宽袖礼袍、织金腰带与绛红下裳",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-049"
+    },
+    {
+      "id": "C077",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C077-completion/front.png"
+      },
+      "name": "唐风女式·轻绢宫廷礼仪裙装（夏款）",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 轻绢宫廷礼仪裙装 · 搭配深红绣花布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-050"
+    },
+    {
+      "id": "C078",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C078-completion/front.png"
+      },
+      "name": "唐风男式·厚衬缘饰宗室礼袍（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "霁蓝厚衬宗室袍、银蓝既有织纹与暖金领缘，内层青白。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室礼服",
+      "season_scope": null,
+      "seasons": [
+        "夏",
+        "冬"
+      ],
+      "display_code": "C-TANG-051"
+    },
+    {
+      "id": "C079",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C079-completion/front.png"
+      },
+      "name": "唐风女式·厚襦保暖裙装（冬款）",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚襦保暖裙装 · 搭配浅蓝布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-052"
+    },
+    {
+      "id": "C080",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C080-completion/front.png"
+      },
+      "name": "唐风男式·单层宽袖圆领官服（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 单层宽袖圆领官服 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-053"
+    },
+    {
+      "id": "C081",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C081-completion/front.png"
+      },
+      "name": "唐风男式·厚衬宽袖圆领官服（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚衬宽袖圆领官服 · 搭配深棕软靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-054"
+    },
+    {
+      "id": "C082",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C082-completion/front.png"
+      },
+      "name": "唐风男式·短内袖重甲装（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短内袖重甲装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅重甲",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-055"
+    },
+    {
+      "id": "C083",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C083-completion/front.png"
+      },
+      "name": "唐风男式·厚袄重甲护肩装（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚袄重甲护肩装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅重甲",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-056"
+    },
+    {
+      "id": "C084",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C084-completion/front.png"
+      },
+      "name": "唐风男式·无袖轻甲薄衫装（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 无袖轻甲薄衫装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅轻甲",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-057"
+    },
+    {
+      "id": "C085",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C085-completion/front.png"
+      },
+      "name": "唐风男式·薄衫护臂值守装（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 薄衫护臂值守装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "护卫装备",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-058"
+    },
+    {
+      "id": "C086",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C086-completion/front.png"
+      },
+      "name": "唐风男式·厚袄护臂值守装（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚袄护臂值守装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "护卫装备",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-059"
+    },
+    {
+      "id": "C087",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C087-completion/front.png"
+      },
+      "name": "唐风男式·薄半臂长罩衫装（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 薄半臂长罩衫装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-060"
+    },
+    {
+      "id": "C088",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C088-completion/front.png"
+      },
+      "name": "唐风男式·厚长罩衣叠穿装（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚长罩衣叠穿装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-061"
+    },
+    {
+      "id": "C089",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C089-completion/front.png"
+      },
+      "name": "唐风男式·短袖腰围裙工作装（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 短袖腰围裙工作装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "围裙劳作装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-062"
+    },
+    {
+      "id": "C090",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C090-completion/front.png"
+      },
+      "name": "唐风男式·素交领长衣便服",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 薄交领长衣便服",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衣便服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-063"
+    },
+    {
+      "id": "C091",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C091-completion/front.png"
+      },
+      "name": "唐风男式·厚衬法会披衣（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚衬法会披衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "法会礼仪僧衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-064"
+    },
+    {
+      "id": "C092",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C092-completion/front.png"
+      },
+      "name": "唐风男式·夹层缘饰道教长衣（秋款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹层缘饰道教长衣 · 搭配炭灰布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "道教衣装",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-TANG-065"
+    },
+    {
+      "id": "C093",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C093-completion/front.png"
+      },
+      "name": "唐风男式·厚衬道教长衣（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 厚衬道教长衣 · 搭配炭灰布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "道教衣装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-066"
+    },
+    {
+      "id": "C094",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C094-completion/front.png"
+      },
+      "name": "唐风女式·夹层交领裙裤装（秋款）",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹层交领裙裤装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "交领衫裙裤",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-TANG-067"
+    },
+    {
+      "id": "C095",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C095-completion/front.png"
+      },
+      "name": "唐风男式·轻半臂舞乐演出装（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 轻半臂舞乐演出装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-068"
+    },
+    {
+      "id": "C096",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C096-completion/front.png"
+      },
+      "name": "唐风男式·夹袄舞乐演出装（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹袄舞乐演出装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-069"
+    },
+    {
+      "id": "C097",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C097-completion/front.png"
+      },
+      "name": "唐风女式·轻半臂披帛舞乐裙装（夏款）",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 轻半臂披帛舞乐裙装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-070"
+    },
+    {
+      "id": "C098",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C098-completion/front.png"
+      },
+      "name": "唐风女式·夹衫披帛舞乐裙装（冬款）",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹衫披帛舞乐裙装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-071"
+    },
+    {
+      "id": "C099",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C099-completion/front.png"
+      },
+      "name": "唐风男式·僧人日常长衣",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "佛教僧人 · 纯服装 · 单层日常长衣（夏款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-TANG-072"
+    },
+    {
+      "id": "C100",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C100-completion/front.png"
+      },
+      "name": "唐风男式·厚衬日常长衣（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "佛教僧人 · 纯服装 · 厚衬日常长衣（冬款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-073"
+    },
+    {
+      "id": "C101",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C101-completion/front.png"
+      },
+      "name": "唐风男式·短袖劳作短衣（夏款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "佛教僧人 · 纯服装 · 短袖劳作短衣（夏款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-TANG-074"
+    },
+    {
+      "id": "C102",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C102-completion/front.png"
+      },
+      "name": "唐风男式·厚袄劳作短衣（冬款）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "佛教僧人 · 纯服装 · 厚袄劳作短衣（冬款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-TANG-075"
+    },
+    {
+      "id": "C103",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C103-song-pure/front.png"
+      },
+      "name": "通用男式·交领束带素长衣",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元"
+      ],
+      "summary": "纯服装 · 交领束带素长衣 · 搭配靛蓝布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衣便服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-GEN-004"
+    },
+    {
+      "id": "C104",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C104-song-pure/front.png"
+      },
+      "name": "宋风男式·护肩长札甲（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 护肩长札甲",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅重甲",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-009"
+    },
+    {
+      "id": "C105",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C105-song-pure/front.png"
+      },
+      "name": "通用男式·无袖短札甲与衣裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "明"
+      ],
+      "summary": "纯服装 · 无袖短札甲与衣裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅轻甲",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-GEN-005"
+    },
+    {
+      "id": "C106",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C106-song-pure/front.png"
+      },
+      "name": "宋风男式·束腕僧人劳作短衣（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 束腕僧人劳作短衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-SONG-010"
+    },
+    {
+      "id": "C107",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C107-song-pure/front.png"
+      },
+      "name": "宋风女式·窄袖道教衫裙（创作参考）",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 窄袖道教衫裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "道教衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-011"
+    },
+    {
+      "id": "C108",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C108-song-pure/front.png"
+      },
+      "name": "宋风男式·舞乐束袖袍裤（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 舞乐束袖袍裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-012"
+    },
+    {
+      "id": "C109",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C109-song-pure/front.png"
+      },
+      "name": "宋风女式·舞乐长袖衫裙（创作参考）",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 舞乐长袖衫裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-SONG-013"
+    },
+    {
+      "id": "C110",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C110-song-pure/front.png"
+      },
+      "name": "宋风男式·童式短衫裤装（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 童式短衫裤装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-014"
+    },
+    {
+      "id": "C111",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C111-song-pure/front.png"
+      },
+      "name": "通用女式·女童侧系短衫与裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": [
+        "汉",
+        "宋"
+      ],
+      "summary": "纯服装 · 女童侧系短衫与裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-GEN-006"
+    },
+    {
+      "id": "C112",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C112-song-pure/front.png"
+      },
+      "name": "宋风男式·绛纱朝服与方心曲领（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 绛纱朝服与方心曲领",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-015"
+    },
+    {
+      "id": "C113",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C113-song-pure/front.png"
+      },
+      "name": "宋风男式·缘饰宗室礼仪袍（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 缘饰宗室礼仪袍 · 搭配深棕布鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-SONG-016"
+    },
+    {
+      "id": "C114",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C114-ming-pure/front.png"
+      },
+      "name": "明风男式·圆领补服袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领补服袍 · 搭配黑色布靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-MING-009"
+    },
+    {
+      "id": "C115",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C115-ming-pure/front.png"
+      },
+      "name": "明风男式·札片长甲与战袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 札片长甲与战袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅甲衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-010"
+    },
+    {
+      "id": "C116",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C116-ming-pure/front.png"
+      },
+      "name": "通用男式·僧众交领长衣",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "纯服装 · 僧众交领长衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-GEN-007"
+    },
+    {
+      "id": "C117",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C117-ming-pure/front.png"
+      },
+      "name": "通用男式·僧众劳作短衣裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "纯服装 · 僧众劳作短衣裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "僧人日常与劳作衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-GEN-008"
+    },
+    {
+      "id": "C118",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C118-ming-pure/front.png"
+      },
+      "name": "明风·织金田相袈裟与长僧袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "明"
+      ],
+      "summary": "赭黄长袍搭布鞋，砖红织金田相袈裟由肩头斜披，薄边沿肩扣下垂，缠枝纹随斜褶转折。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "法会礼仪僧衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-026"
+    },
+    {
+      "id": "C119",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C119-ming-pure/front.png"
+      },
+      "name": "通用男式·道士宽袖长袍",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "纯服装 · 道士宽袖长袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "道教衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-GEN-010"
+    },
+    {
+      "id": "C120",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C120-ming-pure/front.png"
+      },
+      "name": "通用女式·道姑长衣与裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "纯服装 · 道姑长衣与裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "道教衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-GEN-011"
+    },
+    {
+      "id": "C121",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C121-ming-pure/front.png"
+      },
+      "name": "明风男式·男童短袄与裤",
+      "era": "明",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童短袄与裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-011"
+    },
+    {
+      "id": "C122",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C122-ming-pure/front.png"
+      },
+      "name": "明风女式·女童短袄与裙",
+      "era": "明",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童短袄与裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-MING-012"
+    },
+    {
+      "id": "C123",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C123-ming-pure/front.png"
+      },
+      "name": "明风男式·男式舞乐长衫",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式舞乐长衫",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "舞乐演出服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-013"
+    },
+    {
+      "id": "C124",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C124-ming-pure/front.png"
+      },
+      "name": "明风女式·女式舞乐叠裙",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女式舞乐叠裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "舞乐演出服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-014"
+    },
+    {
+      "id": "C125",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C125-ming-pure/front.png"
+      },
+      "name": "明风女式·翟纹大袖宫廷礼裙（创作款）",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 翟纹大袖宫廷礼裙（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-015"
+    },
+    {
+      "id": "C126",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C126-ming-pure/front.png"
+      },
+      "name": "明风男式·玄衣纁裳衮冕服（创作款）",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 玄衣纁裳衮冕服（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-016"
+    },
+    {
+      "id": "C127",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C127-ming-pure/front.png"
+      },
+      "name": "明风男式·宗室礼仪赤罗袍（创作款）",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 宗室礼仪赤罗袍（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室礼仪服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-MING-017"
+    },
+    {
+      "id": "C128",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C128-yuan-pure/front.png"
+      },
+      "name": "元风男式·辫线窄袖袍",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 辫线窄袖袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "蒙古行旅袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-YUAN-001"
+    },
+    {
+      "id": "C129",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C129-yuan-pure/front.png"
+      },
+      "name": "元风男式·皮缘保暖袍",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皮缘保暖袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "蒙古行旅袍",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-YUAN-002"
+    },
+    {
+      "id": "C130",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C130-yuan-pure/front.png"
+      },
+      "name": "元风女式·蒙古贵族宽袖长袍",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 蒙古贵族宽袖长袍 · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "蒙古女式长袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-YUAN-003"
+    },
+    {
+      "id": "C131",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C131-yuan-pure/front.png"
+      },
+      "name": "元风女式·蒙古日常窄袖袍",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 蒙古日常窄袖袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "蒙古女式长袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-YUAN-004"
+    },
+    {
+      "id": "C132",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C132-yuan-pure/front.png"
+      },
+      "name": "元风女式·汉地背心叠穿裙",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 汉地背心叠穿裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "汉地日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-YUAN-005"
+    },
+    {
+      "id": "C133",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C133-yuan-pure/front.png"
+      },
+      "name": "元风女式·皮缘冬季长袍",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皮缘冬季长袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "蒙古女式长袍",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-YUAN-006"
+    },
+    {
+      "id": "C134",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C134-yuan-pure/front.png"
+      },
+      "name": "元风男式·圆领公服袍（创作款）",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领公服袍（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-YUAN-007"
+    },
+    {
+      "id": "C135",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C135-yuan-pure/front.png"
+      },
+      "name": "元风男式·蒙古宫廷织金长袍（创作款）",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 蒙古宫廷织金长袍（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-YUAN-008"
+    },
+    {
+      "id": "C136",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C136-yuan-pure/front.png"
+      },
+      "name": "元风男式·长札甲与战袍",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 长札甲与战袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅甲衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-YUAN-009"
+    },
+    {
+      "id": "C137",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C137-yuan-pure/front.png"
+      },
+      "name": "元风男式·皮札轻甲衣裤",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皮札轻甲衣裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅甲衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-YUAN-010"
+    },
+    {
+      "id": "C138",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C138-yuan-pure/front.png"
+      },
+      "name": "元风男式·男童短袍与裤",
+      "era": "元",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童短袍与裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-YUAN-011"
+    },
+    {
+      "id": "C139",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C139-yuan-pure/front.png"
+      },
+      "name": "元风女式·女童短衫与裙",
+      "era": "元",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童短衫与裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-YUAN-012"
+    },
+    {
+      "id": "C140",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C140-yuan-pure/front.png"
+      },
+      "name": "元风男式·男式舞乐织纹袍",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式舞乐织纹袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "舞乐演出服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-YUAN-013"
+    },
+    {
+      "id": "C141",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C141-yuan-pure/front.png"
+      },
+      "name": "元风女式·女式舞乐叠裙",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女式舞乐叠裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "舞乐演出服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-YUAN-014"
+    },
+    {
+      "id": "C142",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C142-han-pure/front.png"
+      },
+      "name": "汉风·玄衣纁裳礼服（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 玄衣纁裳礼服（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-HAN-009"
+    },
+    {
+      "id": "C143",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C143-han-pure/front.png"
+      },
+      "name": "汉风·大袖绕襟盛装袍",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 大袖绕襟盛装袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷女式盛装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-HAN-010"
+    },
+    {
+      "id": "C144",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C144-han-pure/front.png"
+      },
+      "name": "汉风·披膊长札甲与战袍",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 披膊长札甲与战袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅甲衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-HAN-011"
+    },
+    {
+      "id": "C145",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C145-han-pure/front.png"
+      },
+      "name": "汉风·无袖短札甲与衣裤",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 无袖短札甲与衣裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅甲衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-HAN-012"
+    },
+    {
+      "id": "C146",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C146-han-pure/front.png"
+      },
+      "name": "汉风·男童短襦与裤",
+      "era": "汉",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童短襦与裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-HAN-013"
+    },
+    {
+      "id": "C147",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C147-han-pure/front.png"
+      },
+      "name": "汉风·长袖绕襟舞衣",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 长袖绕襟舞衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "舞乐演出服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-HAN-014"
+    },
+    {
+      "id": "C148",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C148-han-pure/front.png"
+      },
+      "name": "汉风·夹里绕襟长衣",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹里绕襟长衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-HAN-015"
+    },
+    {
+      "id": "C149",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C149-han-pure/front.png"
+      },
+      "name": "汉风·薄质直裾女式长衣",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "明净藕紫直裾，石榴红窄腰带和淡杏交领缘。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-016"
+    },
+    {
+      "id": "C150",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C150-han-pure/front.png"
+      },
+      "name": "汉风·绵絮交领女式冬袍",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 绵絮交领女式冬袍",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-017"
+    },
+    {
+      "id": "C151",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C151-han-pure/front.png"
+      },
+      "name": "通用男式·绗缝劳动短袄与绑腿裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "元"
+      ],
+      "summary": "纯服装 · 绗缝劳动短袄与绑腿裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "短衣工作装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-GEN-012"
+    },
+    {
+      "id": "C152",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C152-han-pure/front.png"
+      },
+      "name": "汉风·薄质玄衣纁裳礼服",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 薄质玄衣纁裳礼服",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-018"
+    },
+    {
+      "id": "C153",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C153-han-pure/front.png"
+      },
+      "name": "汉风·夹绵玄衣纁裳礼服",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹绵玄衣纁裳礼服",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷礼服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-019"
+    },
+    {
+      "id": "C154",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C154-han-pure/front.png"
+      },
+      "name": "汉风·轻罗大袖盛装（创作款）",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 轻罗大袖盛装（创作款）",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷女式盛装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-020"
+    },
+    {
+      "id": "C155",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C155-han-pure/front.png"
+      },
+      "name": "汉风·夹绵大袖绕襟盛装",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 夹绵大袖绕襟盛装",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷女式盛装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-021"
+    },
+    {
+      "id": "C156",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C156-han-pure/front.png"
+      },
+      "name": "汉风·男童薄襦与裤",
+      "era": "汉",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童薄襦与裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-022"
+    },
+    {
+      "id": "C157",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C157-han-pure/front.png"
+      },
+      "name": "汉风·男童绵襦与裤",
+      "era": "汉",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童绵襦与裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-023"
+    },
+    {
+      "id": "C158",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C158-han-pure/front.png"
+      },
+      "name": "汉风·女童薄襦与长裙",
+      "era": "汉",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童薄襦与长裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-HAN-024"
+    },
+    {
+      "id": "C159",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C159-han-pure/front.png"
+      },
+      "name": "汉风·女童绵襦与长裙",
+      "era": "汉",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童绵襦与长裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-025"
+    },
+    {
+      "id": "C160",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C160-han-pure/front.png"
+      },
+      "name": "汉风·夹里长袖绕襟舞衣",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "石榴红绕襟舞衣、金杏袖里、青绿色腰带与朱红裙缘。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "舞乐演出服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-HAN-026"
+    },
+    {
+      "id": "C161",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C161-han-pure/front.png"
+      },
+      "name": "汉末题材·轻质披裹僧衣（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 薄质披裹僧衣",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "早期僧人披裹衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-HAN-027"
+    },
+    {
+      "id": "C162",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C162-season-pure/front.png"
+      },
+      "name": "通用女式·夹里短衫与长裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元"
+      ],
+      "summary": "明净天蓝夹里短衫、桑葚紫长裙、杏白内领。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "日常衫裙",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-GEN-013"
+    },
+    {
+      "id": "C163",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C163-season-pure/front.png"
+      },
+      "name": "宋风·圆领宽袖公服袍（创作款）·冬季夹里款",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领宽袖公服袍（创作款）·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-017"
+    },
+    {
+      "id": "C164",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C164-season-pure/front.png"
+      },
+      "name": "宋风·束腕行旅短装（创作款）·冬季夹里款",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 束腕行旅短装（创作款）·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "行旅短装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-018"
+    },
+    {
+      "id": "C165",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C165-season-pure/front.png"
+      },
+      "name": "宋风·背心叠穿衫裙·夏季薄款",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "浅玉绿薄背心、桃粉衫袖、清杏色裙，青绿系带。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-SONG-019"
+    },
+    {
+      "id": "C166",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C166-season-pure/front.png"
+      },
+      "name": "宋风·背心叠穿衫裙·冬季夹里款",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "蜜杏色夹里背心、胭脂红衫袖、温暖绛红裙，领缘杏白。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "罩衫叠穿日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-020"
+    },
+    {
+      "id": "C167",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C167-season-pure/front.png"
+      },
+      "name": "宋风·对襟长衫与裙·冬季夹里款",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "海棠红夹里长衫、青瓷绿内裙、珍珠白领缘。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "对襟长衫裙装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-021"
+    },
+    {
+      "id": "C168",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C168-season-pure/front.png"
+      },
+      "name": "宋风·交领素色长衣·冬季夹里款",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 交领素色长衣·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衣便服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-022"
+    },
+    {
+      "id": "C169",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C169-season-pure/front.png"
+      },
+      "name": "宋风·舞乐长袖衫裙·冬季夹里款",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 舞乐长袖衫裙·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "演出衣装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-023"
+    },
+    {
+      "id": "C170",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C170-season-pure/front.png"
+      },
+      "name": "宋风·童式短衫裙装·冬季夹里款",
+      "era": "宋",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 童式短衫裙装·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常装",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-SONG-024"
+    },
+    {
+      "id": "C171",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C171-season-pure/front.png"
+      },
+      "name": "明风·圆领补服袍·冬季夹里款",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 圆领补服袍·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "官服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-MING-018"
+    },
+    {
+      "id": "C172",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C172-season-pure/front.png"
+      },
+      "name": "明风·男童短袄与裤·夏季薄款",
+      "era": "明",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童短袄与裤·夏季薄款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-MING-019"
+    },
+    {
+      "id": "C173",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C173-season-pure/front.png"
+      },
+      "name": "明风·女童短袄与裙·冬季夹里款",
+      "era": "明",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童短袄与裙·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "儿童日常服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-MING-020"
+    },
+    {
+      "id": "C174",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C174-season-pure/front.png"
+      },
+      "name": "元风·汉地士人交领长衣·冬季夹里款",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 汉地士人交领长衣·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "汉地日常长衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-YUAN-015"
+    },
+    {
+      "id": "C175",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C175-season-pure/front.png"
+      },
+      "name": "元风·蒙古贵族宽袖长袍·夏季薄款",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 蒙古贵族宽袖长袍·夏季薄款 · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "蒙古女式长袍",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-YUAN-016"
+    },
+    {
+      "id": "C176",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C176-season-pure/front.png"
+      },
+      "name": "元风·蒙古宫廷织金长袍（创作款）·夏季薄款",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 蒙古宫廷织金长袍（创作款）·夏季薄款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷常服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-YUAN-017"
+    },
+    {
+      "id": "C177",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C177-season-pure/front.png"
+      },
+      "name": "元风·蒙古宫廷织金长袍（创作款）·冬季夹里款",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 蒙古宫廷织金长袍（创作款）·冬季夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷常服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-YUAN-018"
+    },
+    {
+      "id": "C178",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C178-badge-revised/front.png"
+      },
+      "name": "明风·一二品武官狮补常服·春秋夹里款",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 一二品武官狮补圆领常服·春秋夹里款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "一二品武官狮补常服",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-MING-021"
+    },
+    {
+      "id": "C179",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C179-badge-revised/front.png"
+      },
+      "name": "明风·一二品武官狮补常服·冬季保暖款",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 一二品武官狮补圆领常服·冬季保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "一二品武官狮补常服",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-MING-022"
+    },
+    {
+      "id": "C180",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C180-season-pure/front.png"
+      },
+      "name": "清风·皇帝朝袍·春夏单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皇帝朝袍·春夏单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "皇帝朝袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-001"
+    },
+    {
+      "id": "C181",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C181-season-pure/front.png"
+      },
+      "name": "清风·皇帝朝袍·秋冬绵款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皇帝朝袍·秋冬绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "皇帝朝袍",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-QING-002"
+    },
+    {
+      "id": "C182",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C182-season-pure/front.png"
+      },
+      "name": "清风·皇后朝服衣装·春夏单款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皇后朝服衣装·春夏单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "皇后朝服衣装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-003"
+    },
+    {
+      "id": "C183",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C183-season-pure/front.png"
+      },
+      "name": "清风·皇后朝服衣装·秋冬绵款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 皇后朝服衣装·秋冬绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "皇后朝服衣装",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-QING-004"
+    },
+    {
+      "id": "C184",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C184-season-pure/front.png"
+      },
+      "name": "清风·宗室男式吉服袍·春夏单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 宗室男式吉服袍·春夏单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室男式吉服袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-005"
+    },
+    {
+      "id": "C185",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C185-season-pure/front.png"
+      },
+      "name": "清风·宗室男式吉服袍·秋冬绵款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 宗室男式吉服袍·秋冬绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室男式吉服袍",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-QING-006"
+    },
+    {
+      "id": "C186",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C186-season-pure/front.png"
+      },
+      "name": "清风·旗人女式盛装氅衣·薄单款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 旗人女式盛装氅衣·薄单款 · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗人女式盛装氅衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-007"
+    },
+    {
+      "id": "C187",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C187-season-pure/front.png"
+      },
+      "name": "清风·旗人女式盛装氅衣·叠穿款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 旗人女式盛装氅衣·叠穿款 · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗人女式盛装氅衣",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-QING-008"
+    },
+    {
+      "id": "C188",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C188-season-pure/front.png"
+      },
+      "name": "清风·旗人女式盛装氅衣·保暖款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 旗人女式盛装氅衣·保暖款 · 影视配色参考",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗人女式盛装氅衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-009"
+    },
+    {
+      "id": "C189",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C189-season-pure/front.png"
+      },
+      "name": "清风·旗人女式素常袍·春夏秋单款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 旗人女式素常袍·春夏秋单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗人女式素常袍",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-QING-010"
+    },
+    {
+      "id": "C190",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C190-season-pure/front.png"
+      },
+      "name": "清风·旗人女式素常袍·冬季绵款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 旗人女式素常袍·冬季绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗人女式素常袍",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-011"
+    },
+    {
+      "id": "C191",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C191-season-pure/front.png"
+      },
+      "name": "清风·汉地女式袄裙·薄单款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 汉地女式袄裙·薄单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "汉地女式袄裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-012"
+    },
+    {
+      "id": "C192",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C192-season-pure/front.png"
+      },
+      "name": "清风·汉地女式袄裙·叠穿款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 汉地女式袄裙·叠穿款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "汉地女式袄裙",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-QING-013"
+    },
+    {
+      "id": "C193",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C193-season-pure/front.png"
+      },
+      "name": "清风·汉地女式袄裙·保暖款",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 汉地女式袄裙·保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "汉地女式袄裙",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-014"
+    },
+    {
+      "id": "C194",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C194-season-pure/front.png"
+      },
+      "name": "清风·男式长衫马褂·薄单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式长衫马褂·薄单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男式长衫与褂类",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-015"
+    },
+    {
+      "id": "C195",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C195-season-pure/front.png"
+      },
+      "name": "清风·男式长衫与坎肩·叠穿款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式长衫与坎肩·叠穿款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男式长衫与褂类",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-QING-016"
+    },
+    {
+      "id": "C196",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C196-season-pure/front.png"
+      },
+      "name": "清风·男式长衫马褂·保暖款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式长衫马褂·保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男式长衫与褂类",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-017"
+    },
+    {
+      "id": "C197",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C197-season-pure/front.png"
+      },
+      "name": "清风·男式短衣裤·薄单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式短衣裤·薄单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男式短衣裤",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-018"
+    },
+    {
+      "id": "C198",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C198-season-pure/front.png"
+      },
+      "name": "清风·男式短衣裤·叠穿款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式短衣裤·叠穿款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男式短衣裤",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-QING-019"
+    },
+    {
+      "id": "C199",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C199-season-pure/front.png"
+      },
+      "name": "清风·男式短衣裤·保暖款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式短衣裤·保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男式短衣裤",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-020"
+    },
+    {
+      "id": "C200",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C200-season-pure/front.png"
+      },
+      "name": "清风·一品文官补褂·春夏单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 一品文官补褂·春夏单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "一品文官补褂",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-021"
+    },
+    {
+      "id": "C201",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C201-season-pure/front.png"
+      },
+      "name": "清风·一品文官补褂·秋冬绵款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 一品文官补褂·秋冬绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "一品文官补褂",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-QING-022"
+    },
+    {
+      "id": "C202",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C202-season-pure/front.png"
+      },
+      "name": "清风·二品武官补褂·春夏单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 二品武官补褂·春夏单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "二品武官补褂",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-023"
+    },
+    {
+      "id": "C203",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C203-season-pure/front.png"
+      },
+      "name": "清风·二品武官补褂·秋冬绵款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 二品武官补褂·秋冬绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "二品武官补褂",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-QING-024"
+    },
+    {
+      "id": "C204",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C204-season-pure/front.png"
+      },
+      "name": "清风·军旅钉甲·春夏单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 军旅钉甲·春夏单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅钉甲",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-025"
+    },
+    {
+      "id": "C205",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C205-season-pure/front.png"
+      },
+      "name": "清风·军旅钉甲·秋冬绵款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 军旅钉甲·秋冬绵款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军旅钉甲",
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "C-QING-026"
+    },
+    {
+      "id": "C206",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C206-season-pure/front.png"
+      },
+      "name": "清风·兵役号衣·薄单款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 兵役号衣·薄单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "兵役号衣",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "display_code": "C-QING-027"
+    },
+    {
+      "id": "C207",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C207-season-pure/front.png"
+      },
+      "name": "清风·兵役号衣·保暖款",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 兵役号衣·保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "兵役号衣",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-028"
+    },
+    {
+      "id": "C208",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C208-season-pure/front.png"
+      },
+      "name": "清风·男童袄裤·薄单款",
+      "era": "清",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童袄裤·薄单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男童袄裤",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-029"
+    },
+    {
+      "id": "C209",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C209-season-pure/front.png"
+      },
+      "name": "清风·男童袄裤·叠穿款",
+      "era": "清",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童袄裤·叠穿款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男童袄裤",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-QING-030"
+    },
+    {
+      "id": "C210",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C210-season-pure/front.png"
+      },
+      "name": "清风·男童袄裤·保暖款",
+      "era": "清",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童袄裤·保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "男童袄裤",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-031"
+    },
+    {
+      "id": "C211",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C211-season-pure/front.png"
+      },
+      "name": "清风·女童袄裙·薄单款",
+      "era": "清",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童袄裙·薄单款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "女童袄裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-QING-032"
+    },
+    {
+      "id": "C212",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C212-season-pure/front.png"
+      },
+      "name": "清风·女童袄裙·叠穿款",
+      "era": "清",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童袄裙·叠穿款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "女童袄裙",
+      "season_scope": null,
+      "seasons": [
+        "秋"
+      ],
+      "display_code": "C-QING-033"
+    },
+    {
+      "id": "C213",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C213-season-pure/front.png"
+      },
+      "name": "清风·女童袄裙·保暖款",
+      "era": "清",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童袄裙·保暖款",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "女童袄裙",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-QING-034"
+    },
+    {
+      "id": "C214",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C214/front.png"
+      },
+      "name": "交领短衫与平口直筒裤",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "浅黄交领短衫配赭色腰带和布鞋，米白平纹麻布裤从膝部直垂至脚踝，宽裤口平折缝边。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-014"
+    },
+    {
+      "id": "C215",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C215/front.png"
+      },
+      "name": "敞襟长罩衫与直筒裤",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "敞襟长罩衫与直筒裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-015"
+    },
+    {
+      "id": "C216",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C216/front.png"
+      },
+      "name": "灰蓝垂袖衫与粉色叠裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "明净灰蓝纱衫、花瓣粉内裙、青蓝腰间系带，颜色透叠。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-016"
+    },
+    {
+      "id": "C217",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C217/front.png"
+      },
+      "name": "绣花肚兜与平口直筒裤",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "浅粉花绣肚兜的尖下摆盖住裤腰，象牙色平纹布裤分腿直垂，裤口宽松平折。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-017"
+    },
+    {
+      "id": "C218",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C218/front.png"
+      },
+      "name": "绣花肚兜、轻纱外衣与平口宽裤",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "淡天青敞襟轻纱外衣露出珊瑚粉绣花肚兜，杏白宽裤自然垂落，两侧平折裤口透过纱摆可见。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-018"
+    },
+    {
+      "id": "C219",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C219/front.png"
+      },
+      "name": "绣花肚兜与双绉长裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "浅粉绣花肚兜搭象牙白真丝双绉长裙，细绉面在迎光处泛出柔光，裙褶自腰头疏密相间地垂落。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-019"
+    },
+    {
+      "id": "C220",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C220/front.png"
+      },
+      "name": "晚清·汉女长袄与褶裙",
+      "era": "晚清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "湖蓝大襟长袄配绛红褶裙。袄裙结构对照馆藏。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "袄裙",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-QING-035"
+    },
+    {
+      "id": "C221",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C221/front.png"
+      },
+      "name": "晚清·商号长衫马褂",
+      "era": "晚清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "蓝灰长衫外罩深青对襟短马褂，保留衣长落差。 参考 那年花开月正圆。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衫马褂",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-QING-036"
+    },
+    {
+      "id": "C222",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C222/front.png"
+      },
+      "name": "民国·民初立领便袄裤",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "象牙白大襟立领便袄，搭清靛蓝直筒裤。衣型参考民初袄裤资料；明暗参照《金粉世家》的米白与蓝色搭配。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "袄裤",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-001"
+    },
+    {
+      "id": "C223",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C223/front.png"
+      },
+      "name": "民国·蓝衫黑裙女学生装",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "清水蓝立领斜襟短衫，七分袖，配黑褶裙与黑布鞋。参考《金粉世家》冷清秋的学生装轮廓和配色。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "学生装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-002"
+    },
+    {
+      "id": "C224",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C224/front.png"
+      },
+      "name": "民国·二十年代宽直身旗袍",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "青绿色宽直身旗袍，宽袖低衩，保留二十年代直筒轮廓。配色参考《金粉世家》的清透青色。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗袍",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-003"
+    },
+    {
+      "id": "C225",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C225/front.png"
+      },
+      "name": "民国·三十年代海派修身旗袍",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "明石榴红疏花长旗袍，高领、收腰、适中开衩。红色疏花参照《情深深雨濛濛》，保留原版纹样。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗袍",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-004"
+    },
+    {
+      "id": "C226",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C226/front.png"
+      },
+      "name": "民国·四十年代短袖日常旗袍",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "清水蓝小格棉布旗袍，低领短袖、膝下窄衩。衣型参考四十年代旗袍资料；浅蓝色调参考《情深深雨濛濛》。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗袍",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-005"
+    },
+    {
+      "id": "C227",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C227/front.png"
+      },
+      "name": "民国·四袋中山装",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "藏蓝翻领封闭式上衣，四枚袋盖口袋，配同色长裤。 参考 金粉世家及首都博物馆中山装展。 可用于县城文职、办事人员等角色的便装搭配。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "中山装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-006"
+    },
+    {
+      "id": "C228",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C228/front.png"
+      },
+      "name": "民国·暗条纹三件套西装",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "条纹翻领上衣、马甲与直筒裤，配浅衬衫和领带。 参考 金粉世家。 可用于民国城市商人及帮会人物的西式着装参考。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "西装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-007"
+    },
+    {
+      "id": "C229",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C229/front.png"
+      },
+      "name": "民国·绗缝棉袄配直筒裤",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "暖枣红立领绗缝棉袄，搭藏青直筒裤。保留冬季便装的绗线和厚度，参考民国剧红衣深裤的配色关系。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "袄裤",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-ROC-008"
+    },
+    {
+      "id": "C230",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C230/front.png"
+      },
+      "name": "民国·短开衫叠穿素旗袍",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "莓红短针织开衫叠穿深蓝立领素旗袍，配黑色低跟搭带鞋。叠穿与红蓝配色参考《情深深雨濛濛》依萍的造型。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "旗袍叠穿",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-009"
+    },
+    {
+      "id": "C231",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C231/front.png"
+      },
+      "name": "民国·长汀红四军军服",
+      "era": "民国",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "1929年长汀红四军军服参考。灰蓝布、八角帽、红领章、半长裤及绑腿。图中搭配编织草鞋。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-010"
+    },
+    {
+      "id": "C232",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C232/front.png"
+      },
+      "name": "民国·八路军灰布军服",
+      "era": "民国",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "抗战初期八路军灰布军服的生成参考，帽式和衣型取一例。图中搭配黑面布鞋。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-011"
+    },
+    {
+      "id": "C233",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C233/front.png"
+      },
+      "name": "民国·华北短褂布裤",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "靛青短褂、宽直布裤与黑面布鞋。适配华北乡村便装、武工队便衣、地方游击队或民兵等角色；乡村土匪造型可借用同类民间衣型。配色为复原推定。 同类短衣布裤可作乡村商号伙计、农人和一般劳作者的创作参考。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "民间便装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-012"
+    },
+    {
+      "id": "C234",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C234/front.png"
+      },
+      "name": "民国·商号长衫",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "深色立领长衫、布裤与黑面布鞋。适用传统商人、掌柜及城市长衫便装，也可供帮会人物创作搭配。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "长衫",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-013"
+    },
+    {
+      "id": "C235",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C235/front.png"
+      },
+      "name": "民国·上海公共租界华捕制服",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "1930年代上海公共租界华捕制服参考，立领制服、檐帽、长裤与黑色系带鞋。配色及背面为推定。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "警服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-014"
+    },
+    {
+      "id": "C236",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C236/front.png"
+      },
+      "name": "民国·国民革命军陆军士兵服",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "1930年代陆军士兵制服取一例，中山装式上衣、布军帽、绑腿及深色布鞋。各部队被装有差异。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-015"
+    },
+    {
+      "id": "C237",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C237/front.png"
+      },
+      "name": "民国·北洋陆军军官常服",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "民初北洋陆军军官常服参考，大檐帽、立领制服、马裤和黑皮长靴。以历史影像可见轮廓为依据，配色为复原推定。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-016"
+    },
+    {
+      "id": "C238",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C238/front.png"
+      },
+      "name": "五十年代·印花布拉吉",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "五十年代城市夏装。翻领、束腰与宽摆印花棉裙，搭黑色低跟鞋。花色为复原选择。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "连衣裙",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-PRC-001"
+    },
+    {
+      "id": "C239",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C239/front.png"
+      },
+      "name": "五十年代·女式列宁装",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "五十年代女职工、女干部便装。双排扣翻领上衣收腰，配直筒裤和黑布鞋。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "列宁装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-PRC-002"
+    },
+    {
+      "id": "C240",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C240/front.png"
+      },
+      "name": "五十年代·灰色干部中山装",
+      "era": "新中国（1949–1978）",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "五十年代干部服代表款。灰色四袋中山装配直筒裤和黑皮鞋；此搭配用于正式场合。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "中山装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-PRC-003"
+    },
+    {
+      "id": "C241",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C241/front.png"
+      },
+      "name": "五六十年代·蓝布工作服",
+      "era": "新中国（1949–1978）",
+      "gender": "通用",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "工厂日常棉布工作服参考。蓝布翻领贴袋短上衣、直筒裤和帆布工作鞋。各厂具体制服有差别。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "工装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-PRC-004"
+    },
+    {
+      "id": "C242",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C242/front.png"
+      },
+      "name": "六七十年代·棉布青年装",
+      "era": "新中国（1949–1978）",
+      "gender": "通用",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "六七十年代城市青年便服参考。蓝灰小领短上衣搭深蓝直裤和黑色布鞋。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "青年装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-PRC-005"
+    },
+    {
+      "id": "C243",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C243/front.png"
+      },
+      "name": "七十年代·乡村棉袄裤",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "北方乡村保暖衣型参考。小花棉袄、直筒棉裤、黑布鞋；图中花色为复原选择。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "棉袄裤",
+      "season_scope": null,
+      "seasons": [
+        "冬"
+      ],
+      "display_code": "C-PRC-006"
+    },
+    {
+      "id": "C244",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C244/front.png"
+      },
+      "name": "六五式·陆军士兵夏服",
+      "era": "新中国（1949–1978）",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "1965年式陆军士兵夏服。红星帽徽配红领章，草绿色棉布上衣、同色长裤与低帮帆布胶鞋；标识为示意。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-PRC-007"
+    },
+    {
+      "id": "C245",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C245/front.png"
+      },
+      "name": "五六十年代·女式两用衫配裙",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "五六十年代城市女装参考。翻领棉布两用衫、深色半裙与黑布鞋，配色为复原选择。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "两用衫",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-PRC-008"
+    },
+    {
+      "id": "C246",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C246/front.png"
+      },
+      "name": "五〇式·女军人夏裙服",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "五十年代初期女军人夏季裙服参考。图示1951年后可见的无沿软帽，搭配棉布裙服与低跟鞋；细节为复原参考。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-PRC-009"
+    },
+    {
+      "id": "C247",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C247/front.png"
+      },
+      "name": "七十年代·女知青花布衫裤",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "七十年代女知青便装取一例。小花长袖棉布衫、宽松深色长裤与胶底帆布鞋，花色为复原选择。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "知青便装",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-PRC-010"
+    },
+    {
+      "id": "C248",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C248/front.png"
+      },
+      "name": "五〇式·陆军士兵套头夏服",
+      "era": "新中国（1949–1978）",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "1950年初期陆军士兵夏服参考，搭大檐帽与套头上衣；陆军自1951年起陆续换回解放帽。标识为示意。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-PRC-011"
+    },
+    {
+      "id": "C249",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C249/front.png"
+      },
+      "name": "五十年代·城市护士工作服",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "参考建国初期护士影像。白色工作外衣、简式白帽与白布鞋；裤装与鞋履为参考搭配。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "医护服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-PRC-012"
+    },
+    {
+      "id": "C250",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C250/front.png"
+      },
+      "name": "七十年代·少先队活动装",
+      "era": "新中国（1949–1978）",
+      "gender": "通用",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "七十年代少先队集体活动服饰参考。白短袖衬衫系红领巾，配蓝长裤与帆布鞋；各校穿着有差别。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "学生装",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-PRC-013"
+    },
+    {
+      "id": "C251",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C251/front.png"
+      },
+      "name": "七十年代·海军水兵夏服",
+      "era": "新中国（1949–1978）",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "1974年海军恢复水兵服后的夏季水兵着装参考。白色上衣、深蓝水兵领及长裤，搭水兵帽和黑鞋；帽饰为示意。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [
+        "夏"
+      ],
+      "display_code": "C-PRC-014"
+    },
+    {
+      "id": "C252",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C252/front.png"
+      },
+      "name": "民国·四六式陆军军官常服",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "国民政府时期（1927–1949）"
+      ],
+      "summary": "1946年后陆军军官常服的关领肩袢式代表款。配大檐帽、直筒裤和系带皮鞋。各部队换装先后不同，标识为示意。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "军服",
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "C-ROC-017"
+    },
+    {
+      "id": "C253",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C253/front.png"
+      },
+      "name": "绣花真丝外套、挂颈肚兜与齐腰长裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "浅湖蓝真丝外套、桃粉绣花肚兜、花瓣粉齐腰裙，既有绣纹青金点缀。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-020"
+    },
+    {
+      "id": "C254",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C254/front.png"
+      },
+      "name": "明风·婚嫁大袖衫与霞帔",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱红织花大袖衫、深蓝花鸟霞帔、红褶裙与绣鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-MING-023"
+    },
+    {
+      "id": "C256",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C256/front.png"
+      },
+      "name": "宋风·青绿金边婚嫁礼衣",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "青绿长款礼衣、金线花边、绛红交领内搭与褶裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-SONG-025"
+    },
+    {
+      "id": "C257",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C257/front.png"
+      },
+      "name": "宋风·新郎朱红圆领礼袍",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱红暗花圆领袍、黑革金牌带与黑布靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-SONG-026"
+    },
+    {
+      "id": "C258",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C258/front.png"
+      },
+      "name": "唐风·青绿半臂齐胸婚嫁裙",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "青绿花纹半臂、朱红衫与披帛、齐胸团花褶裙及绣鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-TANG-076"
+    },
+    {
+      "id": "C259",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C259/front.png"
+      },
+      "name": "民国·二十年代蕾丝立领婚礼长裙",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "象牙白蕾丝立领长袖、低腰缎面长裙与同色低跟鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-ROC-018"
+    },
+    {
+      "id": "C260",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C260/front.png"
+      },
+      "name": "清风·旗人婚嫁红袍与花纹坎肩",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱红暗花长袍、绛红花纹坎肩、盘扣与绣鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-QING-037"
+    },
+    {
+      "id": "C261",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C261/front.png"
+      },
+      "name": "蒙元风·粉白宽袖婚嫁礼袍",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "淡桃粉交襟宽袖袍、青蓝流苏围片、黑金腰带与棕色皮靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-YUAN-019"
+    },
+    {
+      "id": "C262",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C262/front.png"
+      },
+      "name": "清末民初·汉族婚袄、云肩与凤尾裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "清",
+        "民国"
+      ],
+      "summary": "朱红大襟婚袄、四合如意云肩、凤尾裙与红绣鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-GEN-021"
+    },
+    {
+      "id": "C263",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C263/front.png"
+      },
+      "name": "明风·新郎披红孔雀补圆领袍",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱红圆领袍、孔雀补、织金披红与黑皂靴",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-MING-024"
+    },
+    {
+      "id": "C264",
+      "kind": "costume",
+      "views": {
+        "front": "assets/costume/C264/front.png"
+      },
+      "name": "元末武侠·朱红交领披肩嫁衣",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱红交领长衫、金穗短披肩、双蝶腰封与红绣鞋",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "C-YUAN-020"
+    },
+    {
+      "id": "C265",
+      "name": "唐风·诃子式长裙与薄纱大袖衫",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "costume_family": "宫廷女式盛装",
+      "summary": "绛红团花诃子式围裹衣、高腰拼色长裙、浅金薄纱大袖衫与翘头绣鞋",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_eras": null,
+      "pose_category": null,
+      "head_type": null,
+      "views": {
+        "front": "assets/costume/C265/front.png"
+      },
+      "display_code": "C-TANG-077"
+    },
+    {
+      "id": "C272",
+      "name": "唐风影视·玫红长袍与墨绛织金花裙",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "costume_family": "宫廷女式盛装",
+      "summary": "玫红长袍、墨绛散花锦裙、酒红织金镶边与浅香槟色裙缘",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_eras": null,
+      "pose_category": null,
+      "head_type": null,
+      "views": {
+        "front": "assets/costume/C272/front.png"
+      },
+      "display_code": "C-TANG-078"
+    },
+    {
+      "id": "C273",
+      "name": "唐风影视·白底靛蓝花纹高腰衫裙",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "costume_family": "罩衫叠穿日常装",
+      "summary": "象牙白大袖外搭、靛蓝对称花纹领缘与团花胸衣",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_eras": null,
+      "pose_category": null,
+      "head_type": null,
+      "views": {
+        "front": "assets/costume/C273/front.png"
+      },
+      "display_code": "C-TANG-079"
+    },
+    {
+      "id": "C274",
+      "name": "唐风影视·杏金大袖橘红裙与翠色披帛",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "costume_family": "日常衫裙",
+      "summary": "杏金花纹大袖、橘红织花高束裙、翠绿系带与披帛",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_eras": null,
+      "pose_category": null,
+      "head_type": null,
+      "views": {
+        "front": "assets/costume/C274/front.png"
+      },
+      "display_code": "C-TANG-080"
+    },
+    {
+      "id": "C275",
+      "name": "唐风影视·系领白纱长披与金锦裙",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "costume_family": "宫廷女式盛装",
+      "summary": "象牙白系领长纱披、单侧珊瑚花纹、天青织花胸衣与暖金长裙",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_eras": null,
+      "pose_category": null,
+      "head_type": null,
+      "views": {
+        "front": "assets/costume/C275/front.png"
+      },
+      "display_code": "C-TANG-081"
+    },
+    {
+      "id": "I001",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I001/front.png"
+      },
+      "name": "汉风·交领中衣与衬裤",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "内搭参考 · AI 原创设计",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "共享内衬",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-HAN-001"
+    },
+    {
+      "id": "I002",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I002-garment-only/front.png"
+      },
+      "name": "唐风女式·宽袖内衫与无袖交领搭层",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "叠穿参考 · 共享内搭",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-TANG-001"
+    },
+    {
+      "id": "I003",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I003-ming-pure/front.png"
+      },
+      "name": "通用男式·交领短中衣与宽衬裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "唐",
+        "元",
+        "明"
+      ],
+      "summary": "纯服装 · 交领短中衣与宽衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "共享内衬",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-001"
+    },
+    {
+      "id": "I004",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I004-garment-only/front.png"
+      },
+      "name": "唐风女式·侧系带裹身内搭",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "清新明净的柳绿色裹身主体与草绿色侧系带，保留原布纹。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-TANG-002"
+    },
+    {
+      "id": "I005",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I005/front.png"
+      },
+      "name": "明风女式·无袖交领系带内搭",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 无袖交领系带内搭",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "共享内衬",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-MING-001"
+    },
+    {
+      "id": "I006",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I006-garment-only/front.png"
+      },
+      "name": "双片系带内搭",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 前后衣片与侧边系带",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-002"
+    },
+    {
+      "id": "I007",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I007-garment-only/front.png"
+      },
+      "name": "素色交领中衣裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 交领、布带与宽松裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-003"
+    },
+    {
+      "id": "I009",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I009-song-pure/front.png"
+      },
+      "name": "通用男式·交领长中衣与收脚衬裤",
+      "era": "通用",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": [
+        "唐",
+        "宋"
+      ],
+      "summary": "纯服装 · 交领中衣与宽松衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-004"
+    },
+    {
+      "id": "I010",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I010-garment-only/front.png"
+      },
+      "name": "唐风男式·收腕袖中衣与宽松衬裤",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "基础版型 · 共享内搭",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-TANG-003"
+    },
+    {
+      "id": "I011",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I011-garment-only/front.png"
+      },
+      "name": "唐风女式·中衣掖入裙腰示例",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "穿法示例 · 共享内搭",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-TANG-004"
+    },
+    {
+      "id": "I012",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I012-garment-only/front.png"
+      },
+      "name": "通用女式·交领短中衣与长内裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "summary": "纯服装 · 交领短中衣与长内裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-005"
+    },
+    {
+      "id": "I013",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I013-han-pure/front.png"
+      },
+      "name": "汉风·男童中衣与衬裤",
+      "era": "汉",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童中衣与衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "共享内衬",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-HAN-002"
+    },
+    {
+      "id": "I014",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I014-season-pure/front.png"
+      },
+      "name": "通用·儿童交领中衣与衬裤",
+      "era": "通用",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": [
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "summary": "纯服装 · 儿童交领中衣与衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "共享内衬",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-006"
+    },
+    {
+      "id": "I015",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I015-season-pure/front.png"
+      },
+      "name": "通用·儿童交领中衣与内裙",
+      "era": "通用",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "summary": "纯服装 · 儿童交领中衣与内裙",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "共享内衬",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-GEN-007"
+    },
+    {
+      "id": "I016",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I016-season-pure/front.png"
+      },
+      "name": "清风·男式中衣与衬裤",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男式中衣与衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-QING-001"
+    },
+    {
+      "id": "I017",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I017-season-pure/front.png"
+      },
+      "name": "清风·女式中衣与衬裤",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女式中衣与衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-QING-002"
+    },
+    {
+      "id": "I018",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I018-season-pure/front.png"
+      },
+      "name": "清风·男童中衣与衬裤",
+      "era": "清",
+      "gender": "男",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 男童中衣与衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-QING-003"
+    },
+    {
+      "id": "I019",
+      "kind": "inner",
+      "views": {
+        "front": "assets/inner/I019-season-pure/front.png"
+      },
+      "name": "清风·女童中衣与衬裤",
+      "era": "清",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "纯服装 · 女童中衣与衬裤",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "I-QING-004"
+    },
+    {
+      "id": "I020",
+      "kind": "inner",
+      "name": "绛红平口三花小肚兜",
+      "views": {
+        "front": "assets/inner/I020/front.png"
+      },
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "绛红平口三花小肚兜",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "肚兜",
+      "season_scope": null,
+      "seasons": null,
+      "display_code": "I-GEN-008"
+    },
+    {
+      "id": "C276",
+      "name": "秦·文吏双层交领长襦",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "齐膝长襦束革带，下配长裤与方口浅履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "文吏长襦",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C276/front.png"
+      },
+      "display_code": "C-QIN-001"
+    },
+    {
+      "id": "C277",
+      "name": "秦·士卒战袍与行縢",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "窄袖战袍配长裤、布行縢与浅履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "士卒战袍",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C277/front.png"
+      },
+      "display_code": "C-QIN-002"
+    },
+    {
+      "id": "C278",
+      "name": "秦·军吏双襦鱼鳞甲",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "肩胸至腰腹为细密分层的深色鱼鳞状甲片，绛色织物镶边与彩色系结，内着双层交领右衽齐膝长襦，下配长裤浅履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "武官甲衣",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C278/front.png"
+      },
+      "display_code": "C-QIN-003"
+    },
+    {
+      "id": "C279",
+      "name": "秦·百戏彩纹短裙",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "仅展示独立的一件秦代百戏表演者穿的短裙：腰带系束，下摆在膝上，前后片有垂坠量，赭红与深棕几何纹边和彩色织纹。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "百戏演出服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C279/front.png"
+      },
+      "display_code": "C-QIN-004"
+    },
+    {
+      "id": "C280",
+      "name": "秦·宫廷乐舞曳地袍",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "石绿舞袍配朱红交领、腰带与裙缘，细袖口点杏金。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷乐舞长袍",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C280/front.png"
+      },
+      "display_code": "C-QIN-005"
+    },
+    {
+      "id": "C281",
+      "name": "秦·帝王玄色朝袍",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "帝王朝会场合，浓墨黑织物交领长袍，阔袖垂落，朱色窄内领，深色宽带下垂，长裳及履，边缘少量同色织纹。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "帝王朝会服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C281/front.png"
+      },
+      "display_code": "C-QIN-006"
+    },
+    {
+      "id": "C282",
+      "name": "秦·太后绛地重缘礼衣",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "浓绛红礼衣、墨黑外缘、鲜朱内缘与明金菱纹，黑红两层均清晰。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "太后礼衣",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C282/front.png"
+      },
+      "display_code": "C-QIN-007"
+    },
+    {
+      "id": "C283",
+      "name": "秦·宗室女子绕襟长衣",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "成年宗室女子宴居造型，柔和杏黄配茜红，绕襟形成斜向多层衣缘，流畅收腰长裾，丝织物隐约有细密菱格；袖口与腰带有对比色。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室女装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C283/front.png"
+      },
+      "display_code": "C-QIN-008"
+    },
+    {
+      "id": "C284",
+      "name": "秦·宫中侍女束袖裙装",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "为洒扫侍奉设计的女性常衣：浅青窄袖齐胯交领上衣，素麻色及踝下裙，细带束腰，深青布缘和平底浅履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "侍女常衣",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C284/front.png"
+      },
+      "display_code": "C-QIN-009"
+    },
+    {
+      "id": "C285",
+      "name": "秦·里巷女子短襦布裙",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "秦地民间成年女性日常摄影造型，粗麻本白交领短襦、窄袖挽起一折，暖褐色围合式布裙至小腿下，腰系简朴短围布，露出一对草履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "民间女装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C285/front.png"
+      },
+      "display_code": "C-QIN-010"
+    },
+    {
+      "id": "C286",
+      "name": "秦·宗室公子行游锦袍",
+      "kind": "costume",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "明净靛蓝锦袍、朱砂红腰带、杏金几何织锦缘与青白玉佩。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宗室男装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C286/front.png"
+      },
+      "display_code": "C-QIN-011"
+    },
+    {
+      "id": "C287",
+      "name": "霜白绣纱长拖尾外罩与桃粉裙",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "桃粉交领裙外披霜白绣花轻纱，外罩后片连成铺地长尾。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "古风人像写真"
+      ],
+      "views": {
+        "front": "assets/costume/C287/front.png"
+      },
+      "display_code": "C-GEN-022"
+    },
+    {
+      "id": "C288",
+      "name": "汉风·茜红长后裾乐舞袍",
+      "kind": "costume",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "茜红交领舞袍配金杏袖里、墨绿细缘，袍后长裾连贯铺地。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "宫廷乐舞长袍",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "伶人／乐师"
+      ],
+      "views": {
+        "front": "assets/costume/C288/front.png"
+      },
+      "display_code": "C-HAN-028"
+    },
+    {
+      "id": "C289",
+      "name": "唐风·红杏间色高腰长拖尾裙",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "浅杏窄袖短襦配红杏相间高腰裙，青绿系带，条幅随宽大拖尾向外展开。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "高腰衫裙",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "宗室女子"
+      ],
+      "views": {
+        "front": "assets/costume/C289/front.png"
+      },
+      "display_code": "C-TANG-082"
+    },
+    {
+      "id": "C290",
+      "name": "蒙元风·仪仗出行曳地大袖袍",
+      "kind": "costume",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "成年蒙古贵族女眷出行，深石榴红织金丝袍，圆领偏襟右侧扣合，身体宽松无束腰，大而宽的袖身在袖口收窄，袍身从肩直落，深酒红与古金织纹袖缘，后幅厚软锦料极长，连于后背长长曳地。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "仪仗礼袍",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "贵族夫人"
+      ],
+      "views": {
+        "front": "assets/costume/C290/front.png"
+      },
+      "display_code": "C-YUAN-021"
+    },
+    {
+      "id": "C291",
+      "name": "唐风·皇后受册袆衣长后摆（写真款）",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "皇后受册，深青色广袖交领袆衣，成行成对的多彩雉鸟纹、朱红袖缘及领缘，白色中单，青色蔽膝独立垂到膝下，佩玉在两侧。厚重青色后衣片在腰后连出一整幅侧后铺地的长拖尾，纹章庄重有序，摄影延展。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "册封礼服",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "皇后"
+      ],
+      "views": {
+        "front": "assets/costume/C291/front.png"
+      },
+      "display_code": "C-TANG-083"
+    },
+    {
+      "id": "C292",
+      "name": "明风·婚礼长拖尾披风与袄裙（写真款）",
+      "kind": "costume",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "明风婚礼原创摄影造型：朱红立领斜襟短袄、沉红马面裙，裙门金色缠枝花卉；外披一件庄重的独立无袖朱红织金大披风，仅在肩颈以金色系扣固定，前面敞开，露出完整袄裙，从肩背延伸出的厚重披风后幅极长并斜向后方曳地。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "婚嫁披风",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "新娘"
+      ],
+      "views": {
+        "front": "assets/costume/C292/front.png"
+      },
+      "display_code": "C-MING-025"
+    },
+    {
+      "id": "C293",
+      "name": "朱砂云雷纹罗纱三件套",
+      "display_code": "C-GEN-023",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "朱砂挂颈绣衣配绯红与象牙白叠色齐腰裙，外搭开襟大袖红罗衫，古金云雷纹随衣缘转折。裙摆覆住脚背，仅露朱砂色圆头薄底绢履的前缘。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "东方神话写真",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C293/front.png"
+      }
+    },
+    {
+      "id": "I021",
+      "name": "荷塘鸳鸯绣菱形肚兜",
+      "display_code": "I-GEN-009",
+      "kind": "inner",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "水绿色菱形绢面前片配挂颈与侧腰系带，粉白荷花、翠叶与成对鸳鸯绣在水纹之间。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "肚兜",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/inner/I021/front.png"
+      }
+    },
+    {
+      "id": "C294",
+      "name": "荷影绣纱挂颈衫裙",
+      "display_code": "C-GEN-024",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "细带在藕红挂颈上衣前中汇合，绣纱叠在同色衬片上，三朵荷花与荷叶沿衣身错落。杏粉宽袖披衫外搭浅粉齐腰褶裙。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C294/front.png"
+      }
+    },
+    {
+      "id": "C295",
+      "name": "烟桃牡丹平口衫裙",
+      "display_code": "C-GEN-025",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "烟桃色平口上衣无肩带，前片绣牡丹，侧腰系结，尖下摆压在粉色裙腰外。敞襟绣纱披衫搭同色有衬长裙。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/costume/C295/front.png"
+      }
+    }
+  ]
+}

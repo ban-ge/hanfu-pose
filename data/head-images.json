@@ -1,0 +1,3577 @@
+{
+  "width": 900,
+  "height": 1600,
+  "items": [
+    {
+      "id": "H001",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H001-object-only/front.png"
+      },
+      "name": "唐风女式·高盘髻与红簪花（影视参考）",
+      "era": "唐",
+      "gender": "女",
+      "age": "青年",
+      "applicable_eras": null,
+      "summary": "无人物发型 · 高盘环髻与红簪花",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-TANG-001"
+    },
+    {
+      "id": "H002",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H002-ming-pure/front.png"
+      },
+      "name": "通用·低双髻与素带",
+      "era": "通用",
+      "gender": "女",
+      "age": "少年",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "summary": "通用共享 · 低双髻与素带",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-GEN-001"
+    },
+    {
+      "id": "H003",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H003-ming-pure/front.png"
+      },
+      "name": "通用·折角文士软巾帽",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "宋",
+        "元",
+        "明"
+      ],
+      "summary": "通用共享 · 折角文士软巾帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-GEN-001"
+    },
+    {
+      "id": "H004",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H004-ming-pure/front.png"
+      },
+      "name": "明风男式·方巾帽",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 方巾帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-001"
+    },
+    {
+      "id": "H005",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H005-object-only/front.png"
+      },
+      "name": "唐风·高折软幞头（影视参考）",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "独立头饰 · 高折软幞头",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-001"
+    },
+    {
+      "id": "H006",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H006-object-only/front.png"
+      },
+      "name": "唐风男式·军旅护颈盔（纯头饰）",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯素材 · 分片金属盔与后颈防护片 · 将领／士兵／护卫",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-002"
+    },
+    {
+      "id": "H007",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H007-object-only/front.png"
+      },
+      "name": "唐风通用·道教莲瓣束髻冠（纯头饰）",
+      "era": "唐",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯素材 · 木质莲瓣冠与横簪 · 道士／道姑",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-003"
+    },
+    {
+      "id": "H008",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H008-object-only/front.png"
+      },
+      "name": "唐风女式·侧挑高髻与花梳（影视参考）",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物发型 · 侧挑高髻与花梳",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-TANG-002"
+    },
+    {
+      "id": "H009",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H009-object-only/front.png"
+      },
+      "name": "唐风男式·帝王衮冕（纯头饰·创作参考）",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯素材 · 黑表朱里冕板与前后垂旒 · 皇帝",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-004"
+    },
+    {
+      "id": "H010",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H010-object-only/front.png"
+      },
+      "name": "唐风男式·亲王远游冠（纯头饰·创作参考）",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯素材 · 黑色三梁冠与介帻基底 · 亲王／已封亲王的皇子 · 王爷",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-005"
+    },
+    {
+      "id": "H011",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H011-object-only/front.png"
+      },
+      "name": "唐风男式·三梁进贤冠（纯头饰·创作参考）",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "纯素材 · 三梁进贤冠与黑介帻 · 高品级文官",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-006"
+    },
+    {
+      "id": "H012",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H012-completion/front.png"
+      },
+      "name": "唐风皇太子加饰远游冠（无人物·创作参考）",
+      "era": "唐",
+      "gender": "男",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 三梁冠体、金博山与附蝉的组合示意",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-007"
+    },
+    {
+      "id": "H013",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H013-completion/front.png"
+      },
+      "name": "唐风宫廷女性花钗礼饰（无人物·创作参考）",
+      "era": "唐",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 花钗与成组金饰；等级组合待核",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-TANG-003"
+    },
+    {
+      "id": "H014",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H014-completion/front.png"
+      },
+      "name": "通用·竹编行旅笠帽",
+      "era": "通用",
+      "gender": "通用",
+      "age": null,
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "通用共享 · 竹编行旅笠帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-GEN-002"
+    },
+    {
+      "id": "H015",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H015-completion-v2/front.png"
+      },
+      "name": "通用·舞乐双环髻与织带（创作参考）",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "唐",
+        "宋"
+      ],
+      "summary": "无人物头饰 · 双环发髻、短梳与织带",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-002"
+    },
+    {
+      "id": "H016",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H016-song-pure/front.png"
+      },
+      "name": "宋风·展脚幞头（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 展脚幞头",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-SONG-001"
+    },
+    {
+      "id": "H017",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H017-song-pure/front.png"
+      },
+      "name": "宋风·通天冠（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 通天冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-SONG-002"
+    },
+    {
+      "id": "H018",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H018-song-pure/front.png"
+      },
+      "name": "宋风·梁冠（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 梁冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-SONG-003"
+    },
+    {
+      "id": "H019",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H019-song-pure/front.png"
+      },
+      "name": "宋风·军旅护颈盔（创作参考）",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 军旅护颈盔",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-SONG-004"
+    },
+    {
+      "id": "H020",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H020-song-pure/front.png"
+      },
+      "name": "宋风女式·青蓝金饰宫廷礼冠（影视参考）",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "独立头饰 · 青蓝金饰高冠与横展侧饰",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-SONG-005"
+    },
+    {
+      "id": "H021",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H021-song-pure/front.png"
+      },
+      "name": "宋风·高盘髻与侧花簪（影视参考）",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物发型 · 高盘髻与侧花簪",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-SONG-001"
+    },
+    {
+      "id": "H022",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H022-ming-pure/front.png"
+      },
+      "name": "明风男式·翼善冠",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 翼善冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-002"
+    },
+    {
+      "id": "H023",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H023-ming-pure/front.png"
+      },
+      "name": "明风男式·乌纱帽",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 乌纱帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-003"
+    },
+    {
+      "id": "H024",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H024-ming-pure/front.png"
+      },
+      "name": "明风男式·梁冠",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 梁冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-004"
+    },
+    {
+      "id": "H025",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H025-ming-pure/front.png"
+      },
+      "name": "明风男式·帝王冕冠（创作款）",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 帝王冕冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-005"
+    },
+    {
+      "id": "H026",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H026-ming-pure/front.png"
+      },
+      "name": "明风·高筒凤饰礼冠（影视参考）",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "独立头饰 · 高筒凤饰礼冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-006"
+    },
+    {
+      "id": "H027",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H027-ming-pure/front.png"
+      },
+      "name": "明风·高竖编髻与小金饰（影视参考）",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物发型 · 高竖编髻",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-001"
+    },
+    {
+      "id": "H028",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H028-ming-pure/front.png"
+      },
+      "name": "明风男式·护颈军盔",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 护颈军盔",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-007"
+    },
+    {
+      "id": "H029",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H029-ming-pure/front.png"
+      },
+      "name": "通用·道教束髻冠",
+      "era": "通用",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": [
+        "明",
+        "清"
+      ],
+      "summary": "无人物头饰 · 道教束髻冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-GEN-003"
+    },
+    {
+      "id": "H030",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H030-yuan-pure/front.png"
+      },
+      "name": "元风男式·蒙古宫廷檐帽",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 蒙古宫廷檐帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-YUAN-001"
+    },
+    {
+      "id": "H031",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H031-yuan-pure/front.png"
+      },
+      "name": "元风女式·罟罟冠（创作款）",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 罟罟冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-YUAN-002"
+    },
+    {
+      "id": "H032",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H032-yuan-pure/front.png"
+      },
+      "name": "元风·蒙古日常毡帽",
+      "era": "元",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 蒙古日常毡帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-YUAN-003"
+    },
+    {
+      "id": "H033",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H033-yuan-pure/front.png"
+      },
+      "name": "元风·道教束髻冠",
+      "era": "元",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 道教束髻冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-YUAN-004"
+    },
+    {
+      "id": "H034",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H034-yuan-pure/front.png"
+      },
+      "name": "元风男式·圆顶护颈军盔",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 圆顶护颈军盔",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-YUAN-005"
+    },
+    {
+      "id": "H035",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H035-yuan-pure/front.png"
+      },
+      "name": "元风女式·舞乐编髻与绦带",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 舞乐编髻与绦带",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-001"
+    },
+    {
+      "id": "H036",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H036-yuan-pure/front.png"
+      },
+      "name": "元风男式·展脚幞头（创作款）",
+      "era": "元",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 展脚幞头（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-YUAN-006"
+    },
+    {
+      "id": "H037",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H037-yuan-pure/front.png"
+      },
+      "name": "元风女式·蒙古双辫与银饰（创作款）",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 蒙古双辫与银饰（创作款）",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-002"
+    },
+    {
+      "id": "H038",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H038-han-pure/front.png"
+      },
+      "name": "汉风·东汉礼仪冕冠（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 东汉礼仪冕冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-001"
+    },
+    {
+      "id": "H039",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H039-han-pure/front.png"
+      },
+      "name": "汉风·通天冠（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 通天冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-002"
+    },
+    {
+      "id": "H040",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H040-han-pure/front.png"
+      },
+      "name": "汉风·远游冠（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 远游冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-003"
+    },
+    {
+      "id": "H041",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H041-han-pure/front.png"
+      },
+      "name": "汉风·进贤冠（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 进贤冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-004"
+    },
+    {
+      "id": "H042",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H042-han-pure/front.png"
+      },
+      "name": "汉风·武冠（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 武冠（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-005"
+    },
+    {
+      "id": "H043",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H043-han-pure/front.png"
+      },
+      "name": "汉风·札片兜鍪（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 札片兜鍪（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-006"
+    },
+    {
+      "id": "H044",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H044-han-pure/front.png"
+      },
+      "name": "汉风·平上帻（创作款）",
+      "era": "汉",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 平上帻（创作款）",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-HAN-007"
+    },
+    {
+      "id": "H045",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H045-han-pure/front.png"
+      },
+      "name": "通用·低盘髻与木簪",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "通用共享 · 低盘髻与木簪",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-GEN-003"
+    },
+    {
+      "id": "H046",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H046-han-pure/front.png"
+      },
+      "name": "汉风·高髻与金步摇（创作款）",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 高髻与金步摇（创作款）",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-001"
+    },
+    {
+      "id": "H047",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H047-han-pure/front.png"
+      },
+      "name": "通用·儿童双髻与素带",
+      "era": "通用",
+      "gender": "通用",
+      "age": "儿童",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "通用共享 · 儿童双髻与素带",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-GEN-004"
+    },
+    {
+      "id": "H048",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H048-han-pure/front.png"
+      },
+      "name": "通用·束髻与素笄",
+      "era": "通用",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "summary": "通用共享 · 束髻与素笄",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-GEN-005"
+    },
+    {
+      "id": "H049",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H049-han-pure/front.png"
+      },
+      "name": "通用·劳作包头布巾",
+      "era": "通用",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "通用共享 · 劳作包头布巾",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-GEN-004"
+    },
+    {
+      "id": "H050",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H050-han-pure/front.png"
+      },
+      "name": "通用·高盘髻与素簪",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "summary": "通用共享 · 高盘髻与素簪",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": "头饰",
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-GEN-006"
+    },
+    {
+      "id": "H051",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H051-season-pure/front.png"
+      },
+      "name": "清风·皇帝夏朝冠",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 皇帝夏朝冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "HW-QING-001"
+    },
+    {
+      "id": "H052",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H052-season-pure/front.png"
+      },
+      "name": "清风·皇帝冬朝冠",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 皇帝冬朝冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "HW-QING-002"
+    },
+    {
+      "id": "H053",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H053-season-pure/front.png"
+      },
+      "name": "清风·官员夏凉帽（影视参考）",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "独立头饰 · 官员夏凉帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "HW-QING-003"
+    },
+    {
+      "id": "H054",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H054-season-pure/front.png"
+      },
+      "name": "清风·臣属冬吉服冠",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 臣属冬吉服冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "HW-QING-004"
+    },
+    {
+      "id": "H055",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H055-season-pure/front.png"
+      },
+      "name": "清风·皇后夏朝冠",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 皇后夏朝冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "HW-QING-005"
+    },
+    {
+      "id": "H056",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H056-season-pure/front.png"
+      },
+      "name": "清风·皇后冬朝冠",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 皇后冬朝冠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "display_code": "HW-QING-006"
+    },
+    {
+      "id": "H057",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H057-season-pure/front.png"
+      },
+      "name": "清风·两把头与扁方",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "晚清"
+      ],
+      "summary": "无人物头饰 · 两把头与扁方",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-001"
+    },
+    {
+      "id": "H058",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H058-season-pure/front.png"
+      },
+      "name": "清风·后垂辫发",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "晚清"
+      ],
+      "summary": "无人物头饰 · 后垂辫发",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-002"
+    },
+    {
+      "id": "H059",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H059-season-pure/front.png"
+      },
+      "name": "清风·六合瓜皮帽",
+      "era": "清",
+      "gender": "通用",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 六合瓜皮帽",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-QING-007"
+    },
+    {
+      "id": "H060",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H060-season-pure/front.png"
+      },
+      "name": "清风·护颈军盔",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 护颈军盔",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-QING-008"
+    },
+    {
+      "id": "H061",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H061-season-pure/front.png"
+      },
+      "name": "清风·旗人女式钿子",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "无人物头饰 · 旗人女式钿子",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-QING-009"
+    },
+    {
+      "id": "H062",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H062/front.png"
+      },
+      "name": "通用·素木单股簪",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "单股木簪，配日常束发。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-GEN-005"
+    },
+    {
+      "id": "H063",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H063/front.png"
+      },
+      "name": "通用·银云纹双股钗",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双股银钗，云纹钗首。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-GEN-006"
+    },
+    {
+      "id": "H064",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H064/front.png"
+      },
+      "name": "通用·弧背木插梳",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "半圆弧背与短梳齿。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-GEN-007"
+    },
+    {
+      "id": "H065",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H065/front.png"
+      },
+      "name": "汉风·垂叶金步摇（创作款）",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "单股簪身，枝形簪首悬垂叶状金片。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-HAN-008"
+    },
+    {
+      "id": "H066",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H066/front.png"
+      },
+      "name": "唐风·鎏金花纹插梳（创作款）",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "宽扇形梳背，金色重瓣花纹。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-TANG-008"
+    },
+    {
+      "id": "H067",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H067/front.png"
+      },
+      "name": "宋风·丝绢簪花（创作款）",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "粉白绢花簇，短插柄。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-SONG-006"
+    },
+    {
+      "id": "H068",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H068/front.png"
+      },
+      "name": "元风·垂珠银额饰（创作款）",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "银质额带，鬓侧垂挂串珠。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-YUAN-007"
+    },
+    {
+      "id": "H069",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H069/front.png"
+      },
+      "name": "明风·织绣镶玉抹额（创作款）",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "靛蓝织绣宽带，正面有小玉饰，背面系结。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-MING-008"
+    },
+    {
+      "id": "H070",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H070/front.png"
+      },
+      "name": "清风·绒花发枝（创作款）",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "绒线花瓣与绿叶制成的插戴花枝。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HW-QING-010"
+    },
+    {
+      "id": "H071",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H071/front.png"
+      },
+      "name": "汉风·中分垂节辫（创作款）",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "中分束发，后颈垂一条分节束辫。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-HAN-002"
+    },
+    {
+      "id": "H072",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H072/front.png"
+      },
+      "name": "通用·前挑月牙髻",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "一束横向月牙发环向前挑起。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-007"
+    },
+    {
+      "id": "H073",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H073/front.png"
+      },
+      "name": "通用·双鬓盘辫",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "两侧辫子各自在耳侧盘成平贴圆形。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-008"
+    },
+    {
+      "id": "H074",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H074/front.png"
+      },
+      "name": "民国·中分低双辫与素带",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "新中国（1949–1978）"
+      ],
+      "summary": "中分低扎，两条麻花辫，末端系素带。 参考 金粉世家。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-ROC-001"
+    },
+    {
+      "id": "H075",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H075/front.png"
+      },
+      "name": "民国·偏分指推波纹短发",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "发侧波纹紧贴头形，短发收在后颈。 参考 情深深雨濛濛及民国烫发图像。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-ROC-002"
+    },
+    {
+      "id": "H076",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H076/front.png"
+      },
+      "name": "民国·偏分后梳短发",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "发顶偏分，后梳，鬓侧收短。 参考 金粉世家。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-ROC-003"
+    },
+    {
+      "id": "H077",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H077/front.png"
+      },
+      "name": "民国·穆成英·侧分贴鬓低髻",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "侧分发片贴鬓，后颈低盘。 参考 《走马上任》官方主演剧照，后髻为延展。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-ROC-004"
+    },
+    {
+      "id": "H078",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H078/front.png"
+      },
+      "name": "民国·王老五·短寸头",
+      "era": "民国",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": [
+        "新中国（1949–1978）"
+      ],
+      "summary": "头顶留短发，两鬓推短。 参考 《走马上任》官方主演剧照。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-ROC-005"
+    },
+    {
+      "id": "H079",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H079/front.png"
+      },
+      "name": "民国·白秀珠·低盘发配米白宽檐帽",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "偏分低盘发搭米白宽檐洋帽和小珍珠耳饰。 参考 《金粉世家》白秀珠戴帽剧照。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-ROC-006"
+    },
+    {
+      "id": "H080",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H080/front.png"
+      },
+      "name": "五至七十年代·齐耳短发",
+      "era": "新中国（1949–1978）",
+      "gender": "女",
+      "age": null,
+      "applicable_eras": null,
+      "summary": "自然黑色侧分齐耳短发，耳侧收拢，后颈齐整，可配女学生、女职工等日常造型。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-PRC-001"
+    },
+    {
+      "id": "H081",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H081/front.png"
+      },
+      "name": "宋风·婚嫁金珠花冠",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑色镂编冠架、金色花钗、青玉色饰件与短垂珠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-SONG-007"
+    },
+    {
+      "id": "H082",
+      "name": "民国·贴额蕾丝婚纱帽与双侧绢花",
+      "views": {
+        "front": "assets/head/H082/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发向后梳，发际在两鬓显露，象牙白花纹蕾丝帽贴合头顶；两侧绢花固定下垂的长蕾丝面纱。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-007"
+    },
+    {
+      "id": "H083",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H083/front.png"
+      },
+      "name": "清末民初·青蓝珐琅凤冠与红垂珠",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [
+        "清",
+        "民国"
+      ],
+      "summary": "低弧镂空冠、青蓝珐琅花、金凤与两侧珊瑚色长垂珠",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-GEN-008"
+    },
+    {
+      "id": "H084",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H084/front.png"
+      },
+      "name": "汉风·盘辫髻与紫珠弧梳",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "两鬓盘辫、镂空弧梳和珠花",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-003"
+    },
+    {
+      "id": "H085",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H085/front.png"
+      },
+      "name": "汉风·高垂发与双兽金钗",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "拢高髻、双兽形金饰、向外垂金带与长直鬓发",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-004"
+    },
+    {
+      "id": "H086",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H086/front.png"
+      },
+      "name": "汉风·宽环高髻与金叶垂玉",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "宽撑环形发架、金叶正饰、侧贴金花和青玉坠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-005"
+    },
+    {
+      "id": "H087",
+      "name": "汉风·垂鬓高髻与放射金冠",
+      "views": {
+        "front": "assets/head/H087/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高髻顶端簇起细长金色羽枝，由中心向四周舒展，髻边缀小花，两侧留有直垂的鬓发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-006"
+    },
+    {
+      "id": "H088",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H088/front.png"
+      },
+      "name": "汉风·贴鬓长发与粉白珠花",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "贴鬓后拢、斜列粉白珠花、珠丝小簪和长发",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-007"
+    },
+    {
+      "id": "H089",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H089/front.png"
+      },
+      "name": "唐风·团髻与金羽垂叶钗",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "圆束高髻、成对金羽和多支垂叶钗",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-004"
+    },
+    {
+      "id": "H090",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H090/front.png"
+      },
+      "name": "唐风·高髻与金鸟红石步摇",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高髻、偏置金鸟主簪、红石花片和两鬓垂珠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-005"
+    },
+    {
+      "id": "H091",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H091/front.png"
+      },
+      "name": "唐风·双环髻与金栉钿",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "低双环、正中金栉、点珠花钿和细额缘",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-006"
+    },
+    {
+      "id": "H093",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H093/front.png"
+      },
+      "name": "唐风·立髻与青珠金缀",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "紧拢立髻、青珠网、短金缀珠与细长挑针",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-007"
+    },
+    {
+      "id": "H094",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H094/front.png"
+      },
+      "name": "宋风·侧卷髻与金枝珠花",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高侧卷髻、两层金枝小珠花与鬓银花",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-002"
+    },
+    {
+      "id": "H095",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H095/front.png"
+      },
+      "name": "宋风·斜髻与蓝银簪组",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "斜挑扁卷髻、银丝弧簪和宝蓝小花组",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-003"
+    },
+    {
+      "id": "H096",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H096/front.png"
+      },
+      "name": "宋风·团髻与折瓣绢花冠",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "上拢团髻、折瓣绢花、堆叠小花与侧垂细珠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-004"
+    },
+    {
+      "id": "H097",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H097/front.png"
+      },
+      "name": "宋风·团髻与缠枝金芙蓉",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "团髻、缠枝金芙蓉和深红珠枝",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-005"
+    },
+    {
+      "id": "H098",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H098/front.png"
+      },
+      "name": "宋风·高髻与赤珠婚冠",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "上拢高髻、立翅婚冠饰、赤珠细帘与两侧长坠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-006"
+    },
+    {
+      "id": "H099",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H099/front.png"
+      },
+      "name": "元风·双辫与蓝珠额链",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双辫、花形蓝珠鬓饰、浅弧额链及银辫箍",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-003"
+    },
+    {
+      "id": "H100",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H100/front.png"
+      },
+      "name": "元风·绣带垂辫与金纹额冠",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双垂辫、低弧金纹额冠、橙蓝中心圆石和双绣带",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-004"
+    },
+    {
+      "id": "H101",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H101/front.png"
+      },
+      "name": "元风·长辫与银花宝石额箍",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "粗辫、银质宽额箍、圆花宝石与蓝珠长缀",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-005"
+    },
+    {
+      "id": "H102",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H102/front.png"
+      },
+      "name": "元风·双垂发与织金高冠",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双垂发、朱色高冠、青石扣和长绣帛",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-006"
+    },
+    {
+      "id": "H103",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H103/front.png"
+      },
+      "name": "元风·高盘髻与双垂金簪",
+      "era": "元",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "上收盘髻、金丝顶饰、金纹横簪和双侧细垂珠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-YUAN-007"
+    },
+    {
+      "id": "H104",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H104/front.png"
+      },
+      "name": "明风·䯼髻与金丝挑心头面",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深色䯼髻、金挑心、弧形分心和掩鬓",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-002"
+    },
+    {
+      "id": "H105",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H105/front.png"
+      },
+      "name": "明风·高盘髻与蓝花金丝钗",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "上提盘髻、蓝金花钗、细短坠和顶侧花针",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-003"
+    },
+    {
+      "id": "H106",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H106/front.png"
+      },
+      "name": "明风·环髻与浅碧绢花",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "对称侧环髻、浅碧绢花、浅灰花结和暗红束带",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-004"
+    },
+    {
+      "id": "H107",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H107/front.png"
+      },
+      "name": "明风·高髻与金翎青石冠饰",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "后拢高髻、放射状金翎、青蓝宝石和珠坠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-005"
+    },
+    {
+      "id": "H108",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H108/front.png"
+      },
+      "name": "明风·漆纱髻与金带花针",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深色高筒漆纱髻、两层嵌金围带与金花顶簪",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-006"
+    },
+    {
+      "id": "H109",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H109/front.png"
+      },
+      "name": "清风·小两把头与蓝花玉簪",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "紧凑小两把头、靛蓝花簇、浅玉叶、细红扁方",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-003"
+    },
+    {
+      "id": "H110",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H110/front.png"
+      },
+      "name": "清风·横翼旗髻与青蓝簪花",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "扁阔横翼、居中青蓝花簇、双侧小花与金色连接饰",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-004"
+    },
+    {
+      "id": "H111",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H111/front.png"
+      },
+      "name": "清风·拢髻与满幅青蓝钿饰",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "拢髻、圆弧黑底、青蓝花蝶和红珠边缘",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-005"
+    },
+    {
+      "id": "H112",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H112/front.png"
+      },
+      "name": "清风·高横翼与金凤红穗",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高横翼、金凤状主花、彩色辅花和两鬓红穗",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-006"
+    },
+    {
+      "id": "H113",
+      "kind": "head",
+      "views": {
+        "front": "assets/head/H113/front.png"
+      },
+      "name": "清风·拢发软翅与银白团花",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "弧形软翅、银白团花、短小后髻和白珠",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-007"
+    },
+    {
+      "id": "H114",
+      "name": "清风·大拉翅与红绒花金蝶",
+      "views": {
+        "front": "assets/head/H114/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "大朵红绒花压在横阔的黑缎扇形旗头中央，两侧薄金蝶簪与长红丝穗，下方保留真实黑发和鬓角。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-008"
+    },
+    {
+      "id": "H115",
+      "name": "清风·弧鬓刘海与双蝶夹",
+      "views": {
+        "front": "assets/head/H115/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "对应紫薇宫女时期，薄薄的分束前刘海，两鬓垫起成柔和弧线，后收盘发。小巧立体的对蝶发夹夹在左右鬓发上，无横翼。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-009"
+    },
+    {
+      "id": "H116",
+      "name": "清风·绣帽与橙纱垂珠",
+      "views": {
+        "front": "assets/head/H116/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "含香初登场的红色刺绣小帽、橙色轻纱从帽后垂下、浅珠垂边，保留黑发鬓角，面部开口留白，纱巾沿开口两侧垂下。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-010"
+    },
+    {
+      "id": "H117",
+      "name": "清风·王公红顶暖冠",
+      "views": {
+        "front": "assets/head/H117/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "厚而平整的深棕貂毛圆翻檐、红丝冠缨、层叠镂空金花座托起一颗红宝石。王公礼服冠。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-QING-011"
+    },
+    {
+      "id": "H118",
+      "name": "清风·车夫宽檐竹笠",
+      "views": {
+        "front": "assets/head/H118/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "清末街头车夫所用的民间竹篾宽檐笠帽，微低的圆锥顶，展开的浅竹黄色宽檐，布质帽绳自然垂下。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-QING-012"
+    },
+    {
+      "id": "H119",
+      "name": "清风·差役短缨毡暖帽",
+      "views": {
+        "front": "assets/head/H119/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "州县差役日常冬季暖帽创作，乌黑羊毛毡翻檐与暗红短丝缨，平实低矮、帽顶仅布结。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-QING-013"
+    },
+    {
+      "id": "H120",
+      "name": "清风·孝庄金丝冠与红珠",
+      "views": {
+        "front": "assets/head/H120/front.png"
+      },
+      "kind": "head",
+      "era": "清",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "孝庄宫廷造型，近头圆隆的礼冠轮廓，上部由层叠的小型金丝镂空饰件与红珠堆出纵向高度，红珠与金丝自深色发底浮起，保留拢起黑发与鬓角。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-QING-011"
+    },
+    {
+      "id": "H121",
+      "name": "明风·双长辫与褐色缠绳",
+      "views": {
+        "front": "assets/head/H121/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "额发中分向后拧，两条粗黑长辫垂在脸的两侧，尾端浅褐细绳缠数圈。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-007"
+    },
+    {
+      "id": "H122",
+      "name": "明风·银纹双侧高壁纱帽",
+      "views": {
+        "front": "assets/head/H122/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "低平前纱墙与两侧高耸帽壁，侧壁银色卷纹，黑色系绳。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-009"
+    },
+    {
+      "id": "H123",
+      "name": "明风·方筒束发纱帽与横簪",
+      "views": {
+        "front": "assets/head/H123/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "细黑纱圆顶上立小方筒，方头横簪贯穿，帽沿一圈细珠点。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-010"
+    },
+    {
+      "id": "H124",
+      "name": "明风·半束长发与青纹髻冠",
+      "views": {
+        "front": "assets/head/H124/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发半束，两侧长直发垂至胸前，顶髻用小巧青纹方冠收束。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-008"
+    },
+    {
+      "id": "H125",
+      "name": "明风·叠环高髻与横排金翠簪",
+      "views": {
+        "front": "assets/head/H125/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "正中分缝，上后方两层盘环髻，顶端和髻腰各嵌小片金翠花饰。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-009"
+    },
+    {
+      "id": "H126",
+      "name": "明风·武装圆髻与弯银簪",
+      "views": {
+        "front": "assets/head/H126/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "额发全向后紧梳，头顶低矮圆髻，用一支深色横簪与弯月形银饰固定。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-010"
+    },
+    {
+      "id": "H127",
+      "name": "明风·蓝金花戏冠与红绸垂带",
+      "views": {
+        "front": "assets/head/H127/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "蓝金花冠配白色珠饰，两鬓垂红绸花结，露出冠下黑发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-011"
+    },
+    {
+      "id": "H128",
+      "name": "明风·蓝蝶花枝髻与珠穗",
+      "views": {
+        "front": "assets/head/H128/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "中分盘髻上立蓝蝶与银蓝花枝，两侧有珠穗和金色小坠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-012"
+    },
+    {
+      "id": "H129",
+      "name": "明风·直棱金髻冠与横簪",
+      "views": {
+        "front": "assets/head/H129/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "男发向后梳紧束于头顶，狭高金色髻冠有直棱，低座横贯一根细金簪。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-MING-013"
+    },
+    {
+      "id": "H130",
+      "name": "明风·高弧纱罩与团纹额饰武帽",
+      "views": {
+        "front": "assets/head/H130/front.png"
+      },
+      "kind": "head",
+      "era": "明",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "前低后高的黑帽，外部立起高弧透纱罩，帽前圆形铜色纹章，帽沿金属小钉与黑色系绳。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-MING-011"
+    },
+    {
+      "id": "H131",
+      "name": "宋风·行者披发与环形头箍",
+      "views": {
+        "front": "assets/head/H131/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深色宽额带正中嵌铜色环，长发披垂两侧。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-007"
+    },
+    {
+      "id": "H132",
+      "name": "宋风·雪行翻檐毡笠",
+      "views": {
+        "front": "assets/head/H132/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "灰褐软毡帽，前檐翻起，两侧宽檐柔软下垂。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HW-SONG-008"
+    },
+    {
+      "id": "H133",
+      "name": "宋风·朱红软巾与新郎束髻",
+      "views": {
+        "front": "assets/head/H133/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱红织金软巾斜裹顶髻，以横簪固定，巾尾由侧结下垂。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-008"
+    },
+    {
+      "id": "H134",
+      "name": "宋风·交叠环髻与细金叶簪",
+      "views": {
+        "front": "assets/head/H134/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "竖立发环与前髻交叠，左右分插金叶珠枝与小花簪。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-009"
+    },
+    {
+      "id": "H135",
+      "name": "宋风·飞环髻与红绸花结",
+      "views": {
+        "front": "assets/head/H135/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双环髻围红绸花结和金色小簪，两条细红带从髻后垂下。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-010"
+    },
+    {
+      "id": "H136",
+      "name": "宋风·高耸金枝冠与额前赤坠",
+      "views": {
+        "front": "assets/head/H136/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "中分贴鬓，髻上金叶枝条向外舒展，额前垂红珠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-011"
+    },
+    {
+      "id": "H137",
+      "name": "宋风·折翼花钗冠与长珠串",
+      "views": {
+        "front": "assets/head/H137/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "青蓝凤纹花冠配红额边，两侧有折翼花片和长珠串。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-012"
+    },
+    {
+      "id": "H138",
+      "name": "宋风·绞辫绕顶与粉蝶簪",
+      "views": {
+        "front": "assets/head/H138/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "粗绞辫绕顶，侧插粉白蝶簪，鬓下垂细辫。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-013"
+    },
+    {
+      "id": "H139",
+      "name": "宋风·素巾裹髻与垂巾",
+      "views": {
+        "front": "assets/head/H139/front.png"
+      },
+      "kind": "head",
+      "era": "宋",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "灰黑素巾包裹顶髻，宽巾尾从结处沿一侧垂下。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-SONG-014"
+    },
+    {
+      "id": "H140",
+      "name": "唐风·白羽蝶花髻",
+      "views": {
+        "front": "assets/head/H140/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "白色羽瓣与蝶形簪花围绕盘髻，两鬓露出黑发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-008"
+    },
+    {
+      "id": "H141",
+      "name": "唐风·叠珠额链与朱纱覆髻",
+      "views": {
+        "front": "assets/head/H141/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "朱纱从髻顶垂下，额前叠挂紫珠链和金色坠珠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-009"
+    },
+    {
+      "id": "H142",
+      "name": "唐风·贴鬓后髻与单朵紫绢花",
+      "views": {
+        "front": "assets/head/H142/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发贴鬓向后低盘，髻侧簪一朵淡紫绢花，旁配小花苞与深紫细簪。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-010"
+    },
+    {
+      "id": "H143",
+      "name": "唐风·金钿花树与双侧长步摇",
+      "views": {
+        "front": "assets/head/H143/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "两侧环髻横插扇形金饰，前髻嵌镂空金钿，两鬓垂长步摇。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-011"
+    },
+    {
+      "id": "H144",
+      "name": "唐风·高卷髻与双层横金梳",
+      "views": {
+        "front": "assets/head/H144/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高卷髻前嵌蓝金饰，两侧各平插两层金梳。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-012"
+    },
+    {
+      "id": "H145",
+      "name": "唐风·斜折髻与白色长横笄",
+      "views": {
+        "front": "assets/head/H145/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高髻向一侧折卷，白色扁笄横贯髻身，底部饰金花。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-013"
+    },
+    {
+      "id": "H146",
+      "name": "唐风·蓬松灰发髻与木簪",
+      "views": {
+        "front": "assets/head/H146/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "灰黑发丝松盘成高髻，以斜木簪固定，两鬓留散发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-014"
+    },
+    {
+      "id": "H147",
+      "name": "唐风·素白抹额与黑发髻",
+      "views": {
+        "front": "assets/head/H147/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "宽白布抹额横过发际，黑发向后束成圆髻。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-015"
+    },
+    {
+      "id": "H148",
+      "name": "唐风·镂空银冠与束髻",
+      "views": {
+        "front": "assets/head/H148/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发拢起束髻，佩戴回纹镂空银冠和细横簪。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-016"
+    },
+    {
+      "id": "H149",
+      "name": "唐风·细辫双环与红结小花",
+      "views": {
+        "front": "assets/head/H149/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "薄刘海上方，两束细辫绕成窄环，髻侧系红结、点小花，辫尾自然垂下。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-017"
+    },
+    {
+      "id": "H150",
+      "name": "唐风·双折髻与粉绦垂结",
+      "views": {
+        "front": "assets/head/H150/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "齐刘海两侧各折起一束黑发，粉色丝绦穿过发环，长穗垂在鬓边。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-018"
+    },
+    {
+      "id": "H151",
+      "name": "唐风·贴鬓高髻与片金垂珠冠",
+      "views": {
+        "front": "assets/head/H151/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "两鬓向外拢起，冠前嵌彩石，横排金叶下疏疏垂着珠链。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-019"
+    },
+    {
+      "id": "H152",
+      "name": "唐风·月牙髻与金叶额箍",
+      "views": {
+        "front": "assets/head/H152/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "宽扁的月牙髻向两侧展开，细金叶链环绕髻腰，白花从髻后露出。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-020"
+    },
+    {
+      "id": "H153",
+      "name": "唐风·偏圆髻与大朵牡丹",
+      "views": {
+        "front": "assets/head/H153/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "圆润偏髻的一侧簪着大朵粉牡丹，另一侧点缀小金菊。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-021"
+    },
+    {
+      "id": "H154",
+      "name": "唐风·放射金羽舞冠与盘髻",
+      "views": {
+        "front": "assets/head/H154/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "细长金羽从盘髻上方呈扇形展开，中央最高，两鬓垂着短金坠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-022"
+    },
+    {
+      "id": "H155",
+      "name": "唐风·青花银枝与宽横髻",
+      "views": {
+        "front": "assets/head/H155/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "宽横髻上簪浅蓝花簇与分枝银饰，中央的银蓝花结两侧垂下细坠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-023"
+    },
+    {
+      "id": "H156",
+      "name": "唐风·银蝶高筒髻与扇簪",
+      "views": {
+        "front": "assets/head/H156/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高筒髻前扣银蝶，两侧簪粉花，水滴形簪尾从髻后向外展开。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-024"
+    },
+    {
+      "id": "H157",
+      "name": "唐风·层叠鬓卷与金橙花钗",
+      "views": {
+        "front": "assets/head/H157/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "鬓发卷成数层圆环，髻顶簪两簇金橙花钗，链饰沿发卷垂落。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-025"
+    },
+    {
+      "id": "H158",
+      "name": "唐风·齐额包髻与红珠网链",
+      "views": {
+        "front": "assets/head/H158/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发在额前齐平，两侧盘成圆包髻，额前的金色链网间缀红珠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-026"
+    },
+    {
+      "id": "H159",
+      "name": "唐风·莲瓣髻与玫红簪花",
+      "views": {
+        "front": "assets/head/H159/front.png"
+      },
+      "kind": "head",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深紫色尖瓣在髻顶叠成莲花，下方卷发绕浅金珠链，髻间点缀玫红簪花。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-TANG-027"
+    },
+    {
+      "id": "H160",
+      "name": "汉风·双卷髻与额心小花",
+      "views": {
+        "front": "assets/head/H160/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "额前留疏齐刘海，两束黑发从中分处向两边卷起，在中央以一枚小粉花收束。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-008"
+    },
+    {
+      "id": "H161",
+      "name": "汉风·斜分鬓卷与对称银花",
+      "views": {
+        "front": "assets/head/H161/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "额发深斜分贴额，两鬓卷发各贴一枚明亮银色花片，后方一束直发下垂。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-009"
+    },
+    {
+      "id": "H162",
+      "name": "汉风·高拱髻与横簪垂链",
+      "views": {
+        "front": "assets/head/H162/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "额前的黑发向上高拱，后髻宽大；髻顶点缀镂空金花，两侧水平伸出细金簪，一侧悬坠金链。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-010"
+    },
+    {
+      "id": "H163",
+      "name": "汉风·束顶髻与双翅金饰",
+      "views": {
+        "front": "assets/head/H163/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "儿童",
+      "applicable_eras": null,
+      "summary": "黑发向后梳紧，在头顶收为紧凑发髻；中央金饰双翅尖细向上，两旁金羽斜挑，轮廓轻巧。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-011"
+    },
+    {
+      "id": "H164",
+      "name": "汉风·斜折高髻与细花簪",
+      "views": {
+        "front": "assets/head/H164/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "高髻由一束黑发斜折而成，保留明显的折角；细小的深紫与银色花簪沿两侧点缀。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-012"
+    },
+    {
+      "id": "H165",
+      "name": "汉风·高髻与横贯长笄",
+      "views": {
+        "front": "assets/head/H165/front.png"
+      },
+      "kind": "head",
+      "era": "汉",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "紧凑黑髻正面嵌银色小饰，细长深色横笄穿过髻底向两边伸出，脸侧各垂一束黑发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-HAN-013"
+    },
+    {
+      "id": "H166",
+      "name": "民国·齐刘海长直发与细发箍",
+      "views": {
+        "front": "assets/head/H166/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "前额是轻薄齐刘海，黑色长直发披在身后，细窄浅色发箍横过头顶。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-008"
+    },
+    {
+      "id": "H167",
+      "name": "民国·斜刘海与外翻短卷",
+      "views": {
+        "front": "assets/head/H167/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "额发向一侧斜扫，鬓发烫出蓬松的大卷，发梢在两颊外侧向外翻起。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-009"
+    },
+    {
+      "id": "H168",
+      "name": "民国·中分侧卷与披发",
+      "views": {
+        "front": "assets/head/H168/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "前发中分，左右鬓发各向后卷成一条紧贴头形的长脊，在后方收拢；其余长直发自然披下。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-010"
+    },
+    {
+      "id": "H169",
+      "name": "民国·齐额短刘海与长穗程程辫",
+      "views": {
+        "front": "assets/head/H169/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "浓密短刘海平齐落在眉上，两侧低编黑色麻花辫，在辫身中段束住，下半段留醒目的长直发穗。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-011"
+    },
+    {
+      "id": "H170",
+      "name": "民国·贴额碎刘海与拢发",
+      "views": {
+        "front": "assets/head/H170/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发贴着头形向后收拢，额前梳下几绺长短不一的细碎短发，露出两鬓，整体简素。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-012"
+    },
+    {
+      "id": "H171",
+      "name": "民国·斜戴小礼帽与收拢短卷",
+      "views": {
+        "front": "assets/head/H171/front.png"
+      },
+      "kind": "head",
+      "era": "民国",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑色短卷发向后收拢，前额斜落一片弧形刘海，头顶一侧斜扣一顶小巧的深蓝色舞台礼帽。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "display_code": "HS-ROC-013"
+    },
+    {
+      "id": "H172",
+      "name": "秦·士卒右偏圆髻",
+      "kind": "head",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发收拢，在佩戴者头顶右侧盘成紧实圆髻。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/head/H172/front.png"
+      },
+      "display_code": "HS-QIN-001"
+    },
+    {
+      "id": "H173",
+      "name": "秦·文吏系带长冠",
+      "kind": "head",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深褐双板冠体，两侧冠带结于颌下。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/head/H173/front.png"
+      },
+      "display_code": "HW-QIN-001"
+    },
+    {
+      "id": "H174",
+      "name": "秦风·惠文后编髻垂饰",
+      "kind": "head",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "编发高髻，两侧垂饰衬长发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "魏纾"
+      ],
+      "views": {
+        "front": "assets/head/H174/front.png"
+      },
+      "display_code": "HS-QIN-002"
+    },
+    {
+      "id": "H175",
+      "name": "秦风·宫廷横簪盘髻",
+      "kind": "head",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双团盘髻收起长发，金色横簪两端外露。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "宫廷贵妇"
+      ],
+      "views": {
+        "front": "assets/head/H175/front.png"
+      },
+      "display_code": "HS-QIN-003"
+    },
+    {
+      "id": "H176",
+      "name": "秦风·秦王玄冕",
+      "kind": "head",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑色冕板下垂珠旒，两侧系带。珠数及纹饰为摄影设计。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "嬴政"
+      ],
+      "views": {
+        "front": "assets/head/H176/front.png"
+      },
+      "display_code": "HW-QIN-002"
+    },
+    {
+      "id": "H177",
+      "name": "秦风·公主折环披发",
+      "kind": "head",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "黑发折回形成单个高环，环根银饰与后方长发呼应。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "荧玉"
+      ],
+      "views": {
+        "front": "assets/head/H177/front.png"
+      },
+      "display_code": "HS-QIN-004"
+    },
+    {
+      "id": "H178",
+      "name": "秦风·宣太后提梁饰盘髻",
+      "kind": "head",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "弧形铜色提梁饰跨在高盘髻两侧。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "宣太后"
+      ],
+      "views": {
+        "front": "assets/head/H178/front.png"
+      },
+      "display_code": "HS-QIN-005"
+    },
+    {
+      "id": "H179",
+      "name": "秦风·拨形簪侧束长发",
+      "kind": "head",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "偏侧长发配高盘髻，拨片形簪斜穿发髻。剧中簪式有后代元素。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "白雪"
+      ],
+      "views": {
+        "front": "assets/head/H179/front.png"
+      },
+      "display_code": "HS-QIN-006"
+    },
+    {
+      "id": "H180",
+      "name": "秦风·军吏双卷尾冠",
+      "kind": "head",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "深赭织冠上方两片回卷，冠带下垂。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "高级军吏"
+      ],
+      "views": {
+        "front": "assets/head/H180/front.png"
+      },
+      "display_code": "HW-QIN-003"
+    },
+    {
+      "id": "H181",
+      "name": "秦风·宫中素面低髻",
+      "kind": "head",
+      "era": "秦",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "中分贴鬓，后发收向低处，保留素净的正面轮廓。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "宫中女子"
+      ],
+      "views": {
+        "front": "assets/head/H181/front.png"
+      },
+      "display_code": "HS-QIN-007"
+    },
+    {
+      "id": "H182",
+      "name": "秦风·武士束带编辫扁髻",
+      "kind": "head",
+      "era": "秦",
+      "gender": "男",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "多股黑辫折回束成扁髻，根部用布带打结。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "applicable_roles": [
+        "武士"
+      ],
+      "views": {
+        "front": "assets/head/H182/front.png"
+      },
+      "display_code": "HS-QIN-008"
+    },
+    {
+      "id": "H184",
+      "name": "牡丹绢花垂珠步摇",
+      "display_code": "HW-GEN-010",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "胭脂粉牡丹绢花配浅蓝花钿、细金枝与珍珠，步摇短链与长珠串分别垂落。",
+      "pose_category": null,
+      "head_type": "headwear",
+      "costume_family": null,
+      "season_scope": "不分季节",
+      "seasons": [],
+      "views": {
+        "front": "assets/head/H184/front.png"
+      }
+    }
+  ]
+}
