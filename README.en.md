@@ -10,13 +10,13 @@ An open image library for planning Hanfu portrait shoots, sharing styling ideas,
 
 ## Browse and download
 
-The three public indexes contain **653 sets and 1,631 images**. Find an entry by name or ID, open the image at the listed path in GitHub, and select **Download raw file**. For programmatic downloads, append the indexed path to `https://raw.githubusercontent.com/ban-ge/hanfu-pose/main/`. Replace `main` with a commit hash to pin the file to a specific version.
+The three public indexes contain **654 sets and 1,632 images**. Find an entry by name or ID, open the image at the listed path in GitHub, and select **Download raw file**. For programmatic downloads, append the indexed path to `https://raw.githubusercontent.com/ban-ge/hanfu-pose/main/`. Replace `main` with a commit hash to pin the file to a specific version.
 
 Cards use a category–period–number code such as `C-TANG-001`. Each group has its own sequence. Search accepts both codes and original asset IDs, and image paths use the original IDs.
 
 | Category | Sets | Index | Available views |
 | --- | ---: | --- | --- |
-| Outer garments | 288 | [Garment index](data/garment-images.json) | Front |
+| Outer garments | 289 | [Garment index](data/garment-images.json) | Front |
 | Inner garments | 20 | [Garment index](data/garment-images.json) | Front |
 | Hairstyles and headwear | 182 | [Headwear index](data/head-images.json) | Front |
 | Poses | 163 | [Pose index](data/pose-images.json) | Front, three-quarter, side, high angle, low angle, plus a sample portrait |

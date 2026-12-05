@@ -23490,6 +23490,36 @@
         "正面"
       ],
       "presentation": "garment-only"
+    },
+    {
+      "id": "C296",
+      "name": "竹影灰青交领纱衫与米白长裙",
+      "display_code": "C-GEN-026",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "灰青竹纹薄纱交领衫，宽袖侧系，腰挂流苏荷包；米白褶裙配浅青绣鞋。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "description": "灰青竹纹薄纱交领衫，宽袖侧系，腰挂流苏荷包；米白褶裙配浅青绣鞋。",
+      "prompt": "灰青竹纹薄纱交领衫，宽袖侧系，腰挂流苏荷包；米白褶裙配浅青绣鞋。春末至夏季日常写真，白底去人物正面整套服装，完整呈现领口、袖口、裙摆与鞋履，9:16。",
+      "status": "创作参考",
+      "image": "assets/costume/C296/front.png",
+      "view_files": {
+        "front": "assets/costume/C296/front.png"
+      },
+      "views": [
+        "正面"
+      ],
+      "presentation": "garment-only"
     }
   ]
 }

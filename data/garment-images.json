@@ -6597,6 +6597,28 @@
       "views": {
         "front": "assets/costume/C295/front.png"
       }
+    },
+    {
+      "id": "C296",
+      "name": "竹影灰青交领纱衫与米白长裙",
+      "display_code": "C-GEN-026",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "灰青竹纹薄纱交领衫，宽袖侧系，腰挂流苏荷包；米白褶裙配浅青绣鞋。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "views": {
+        "front": "assets/costume/C296/front.png"
+      }
     }
   ]
 }
