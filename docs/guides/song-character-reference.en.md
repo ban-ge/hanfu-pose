@@ -2,7 +2,7 @@
 
 [简体中文](song-character-reference.md) · [Dynasty production guide](dynasty-reference-workflow.en.md)
 
-Use this example to plan combinations. Reuse inner layers across seasons and add outerwear for a distinct construction. Produce individual images in authorized batches.
+Use this example to plan combinations. Describe inner layers as part of the outfit and add garments for distinct construction. Produce individual images in authorized batches.
 
 ## Scope and sources
 
@@ -18,7 +18,7 @@ These entries are design proposals. Terms such as “inn attendant” and “mai
 
 ## Seasonal layers
 
-Adapt each suggestion to local weather, class, and working conditions. Store inner and outer garments separately and reuse identical cuts. The table describes styling options.
+Adapt each suggestion to local weather, class, and working conditions. Document inner layers as styling and reuse garments with identical cuts. The table describes styling options.
 
 | Season | Inner layers | Outer and lower garments | Footwear and movement |
 | --- | --- | --- | --- |

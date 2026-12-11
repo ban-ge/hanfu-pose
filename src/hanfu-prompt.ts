@@ -6,7 +6,7 @@ const preset = "【汉服组合摄影】";
 const identityLabel = "自定义形象：";
 const sceneLabel = "自定义内容：";
 
-export function buildHanfuPrompt(references: ReadonlyArray<{ kind: 'pose' | 'head' | 'costume' | 'inner'; angle: Angle } | null>, identity: string, content: string, aspect: string) {
+export function buildHanfuPrompt(references: ReadonlyArray<{ kind: 'pose' | 'head' | 'costume'; angle: Angle; recolorable?: boolean } | null>, identity: string, content: string, aspect: string) {
   const lines = [preset, "生成一张写实服饰人像照片。"];
   const people: string[] = [];
   let hair = false;
@@ -21,13 +21,15 @@ export function buildHanfuPrompt(references: ReadonlyArray<{ kind: 'pose' | 'hea
       lines.push(image + "为姿势参考。按" + angle + "机位还原人物朝向、手势、重心和双脚前后关系；将模型动作转化为自然的真人姿态。");
     } else if (reference.kind === "head") {
       hair = true;
-      lines.push(image + "为发型配饰参考。按图呈现分缝、发髻位置和轮廓，冠帽、簪钗按图示方向佩戴，保持人物面容和头部比例。");
+      lines.push(image + "为发型配饰参考。仅采用图中的梳发方式、发髻和饰物。按拍摄对象的头型调整冠帽、簪钗的大小和佩戴位置，忽略展示头模的面部轮廓、额头和肤色。");
+    } else if (reference.recolorable && content.trim()) {
+      lines.push(image + "为素色服饰参考。保留形制、面料和系带位置。自定义内容中指定衣片颜色时采用指定颜色，其余沿用参考图。");
     } else {
       lines.push(image + "为服饰参考。还原衣装形制、面料、纹样、配色、叠穿顺序和系带位置，衣袖与下摆随动作自然垂落。");
     }
   });
   if (people.length) {
-    lines.push("人物身份以" + people[0] + "为准。保持同一个人的实际年龄、脸型、五官比例、眼形、鼻形、唇形和肤色，转头、俯拍或仰拍时仍可辨认。脸、颈、手和其他可见皮肤保持一致的肤色基调，随现场光线自然变化。");
+    lines.splice(2, 0, "人物身份以" + people[0] + "为准。保持同一个人的实际年龄、脸型、五官比例、眼形、鼻形、唇形和肤色，保留自然的不对称特征，转头、俯拍或仰拍时仍可辨认。换装、梳发或佩戴头饰时，保留本人发际线、额头比例、颧骨与下颌轮廓。脸、颈、手和其他可见皮肤保持一致的肤色基调，随现场光线自然变化。");
     if (!hair) lines.push("沿用" + people[0] + "的发型、发色和发际线。");
   }
   if (identity.trim()) lines.push(people.length ? "自定义形象用于补充与人物参考相符的神态、妆容或气质。" : "按自定义形象塑造人物，年龄、面容和体态协调，保留自然的个人特征。");

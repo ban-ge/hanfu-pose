@@ -54,6 +54,14 @@ for index in ('garment', 'head', 'pose'):
                 assert entry.get(key) == value, (ident, key)
         if index == 'pose':
             assert (entry['example'], entry['exampleFull']) == (files['example'], files['example-full']), ident
+        if 'colorways' in item:
+            colors = item['colorways']
+            assert colors[0]['image'] == views['front'], ident
+            assert len({color['image'] for color in colors}) == len(colors), ident
+            for color in colors:
+                assert color['label'] and image_size(ROOT / color['image']) == (900, 1600), ident
+                assert image_size(ROOT / color['thumbnail']) == (90, 160), ident
+                expected_files.update((color['image'], color['thumbnail']))
         expected_files.update(files.values())
         for angle, name in files.items():
             size = (360, 640) if angle == 'example' else (900, 1600)

@@ -46,9 +46,26 @@ dialog::backdrop { background: rgb(0 0 0 / .76); }
 .card-add[aria-disabled="true"] { background: #365348; }
 .card-icon { display: grid; place-items: center; min-width: 28px; min-height: 28px; }
 .card-icon[aria-pressed="true"] { color: #e49c99; }
+button[data-garment-thumb]:not(:focus-visible) { outline: none; }
+button[data-garment-thumb] img { object-fit: contain; }
+.garment-thumb-icon {
+  position: absolute; inset: 0; margin: auto; width: 1rem; border-radius: 50%;
+  background: white; color: #333b37; box-shadow: 0 1px 3px #17251d55;
+}
+button[aria-pressed="true"] > .garment-thumb-icon {
+  background: #07c160; color: white; box-shadow: 0 0 0 1px white, 0 1px 3px #17251d55;
+}
 @media (hover: hover) and (pointer: fine) {
+  button[data-garment-thumb] { cursor: pointer; }
+  button[data-garment-thumb]:hover { border-color: #07c160; }
+  button[data-garment-thumb][aria-pressed="false"]:not(:hover):not(:focus-visible) > .garment-thumb-icon { opacity: 0; }
+  button[data-garment-thumb]:is(:hover, :focus-visible, [aria-pressed="true"])::before {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: rgb(34 52 44 / 16%); pointer-events: none;
+  }
+  .garment-thumb-icon { z-index: 2; }
   .card-action { opacity: 0; pointer-events: none; }
-  .card-add { translate: 0 4px; }
+  .card-action.card-add { translate: 0 4px; }
   .reference-card:hover .card-action, .reference-card:focus-within .card-action,
   .card-action[aria-pressed="true"], .card-action[aria-disabled="true"] { opacity: 1; pointer-events: auto; translate: none; }
 }

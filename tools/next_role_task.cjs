@@ -9,9 +9,10 @@ const requestedEra = process.argv[2];
 const eras = requestedEra ? [requestedEra] : ['汉', '唐', '宋', '元', '明', '清'];
 if (eras.some(era => !['汉', '唐', '宋', '元', '明', '清'].includes(era))) throw new Error('Unsupported era');
 const seasons = ['春', '夏', '秋', '冬'];
-const slots = new Set(catalog.filter(i => i.role && i.season && ['inner', 'costume'].includes(i.kind)).map(i => [i.era, i.role, i.gender, i.season, i.kind].join('|')));
+const slots = new Set(catalog.filter(i => i.role && i.season && i.kind === 'costume').map(i => [i.era, i.role, i.gender, i.season, i.kind].join('|')));
 const tasks = [];
-for (const role of exported.roleCatalog) for (const gender of role.genders) for (const season of seasons) for (const era of eras) for (const kind of ['inner', 'costume']) {
+const kind = 'costume';
+for (const role of exported.roleCatalog) for (const gender of role.genders) for (const season of seasons) for (const era of eras) {
   if (['汉', '唐', '宋', '元', '明', '清'].includes(era) || !role.eras.includes(era) || slots.has([era, role.name, gender, season, kind].join('|'))) continue;
   tasks.push({ era, role: role.name, gender, season, kind, outer: role.outer, head: role.head, note: role.note || '', seasonInfo: exported.seasonLayers[season] });
 }

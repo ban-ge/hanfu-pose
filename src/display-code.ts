@@ -1,4 +1,4 @@
-const categories = ['C', 'I', 'HS', 'HW', 'P'];
+const categories = ['C', 'HS', 'HW', 'P'];
 const periods = ['GEN', 'QIN', 'HAN', 'TANG', 'SONG', 'YUAN', 'MING', 'QING', 'ROC', 'PRC'];
 
 export function compareDisplayCodes(a: { display_code: string }, b: { display_code: string }) {

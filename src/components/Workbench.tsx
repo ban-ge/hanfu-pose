@@ -1,5 +1,5 @@
 import { GenerateImage } from './GenerateImage';
-import { assetUrl, choiceSlots, slotLabels, matchesEra, viewLabels, type ReferenceChoices, type ChoiceSlot } from '../types';
+import { choiceImage, assetUrl, choiceSlots, slotLabels, matchesEra, viewLabels, type ReferenceChoices, type ChoiceSlot } from '../types';
 
 type Choices = ReferenceChoices;
 type Props = { onPick: (slot: ChoiceSlot) => void; choices: Choices; onRemove: (kind: ChoiceSlot) => void; scene: string; onSceneChange: (scene: string) => void };
@@ -18,7 +18,7 @@ export const Workbench = ({ choices, onPick, onRemove, scene, onSceneChange }: P
         <div className="mt-3 grid grid-cols-3 gap-2">
           {choiceSlots.map(slot => {
             const choice = choices[slot];
-            const image = choice?.item.view_files[choice.angle];
+            const image = choice && choiceImage(choice);
             const label = slotLabels[slot];
             return (
               <div key={slot} className="min-w-0">
@@ -26,7 +26,7 @@ export const Workbench = ({ choices, onPick, onRemove, scene, onSceneChange }: P
                   className="grid h-20 w-full place-items-center overflow-hidden rounded-lg border border-[#52614e] bg-[#29342b] hover:border-[#c4d89c]">
                   {image && choice ? <img src={assetUrl(image)} alt={choice.item.name} className="size-full object-contain" /> : <span aria-hidden="true" className="text-xl text-[#b4c4b0]">+</span>}
                 </button>
-                <p className="mt-1.5 text-xs">{label} · {choice ? viewLabels[choice.angle] : slot === 'head' ? '可选' : '必选'}</p>
+                <p className="mt-1.5 text-xs">{label} · {choice ? choice.colorway?.label ?? viewLabels[choice.angle] : slot === 'head' ? '可选' : '必选'}</p>
                 {image && choice && <div className="mt-1 text-xs text-[#c5d7bc]">
                   <p className="truncate" title={choice.item.name}>{choice.item.name}</p>
                   <div className="mt-1 flex flex-wrap gap-x-3">

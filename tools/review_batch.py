@@ -40,7 +40,7 @@ def digest(path):
 
 
 def group(item):
-    return CLOTH if item["kind"] in ("costume", "inner") else STYLE
+    return CLOTH if item["kind"] == "costume" else STYLE
 
 
 def files(item):
@@ -135,7 +135,7 @@ def apply(args, catalog, items):
                         f"{k} 需核对保留款 {target} 的当前正面图哈希")
                 dest = items[target]
                 same_age = dest.get("age") == i.get("age") or (
-                    i["kind"] in ("costume", "inner") and row.get("verified_age") == "成年"
+                    i["kind"] == "costume" and row.get("verified_age") == "成年"
                     and {dest.get("age"), i.get("age")} == {None, "成年"})
                 require(same_age and all(dest.get(key) == i.get(key) for key in ("kind", "head_type")) and
                         dest["gender"] in (i["gender"], "通用") and dest["era"] in (i["era"], "通用"),
@@ -234,7 +234,7 @@ def apply(args, catalog, items):
     if redirects:
         for path in Path("data").glob("*-role-outfits.json"):
             for role in document(path):
-                for field in ("costume", "inner", "head"):
+                for field in ("costume", "head"):
                     role[field] = list(dict.fromkeys(v for old in role[field] if (v := redirects.get(old, old))))
                 for old, target in redirects.items():
                     if old in re.findall(r"[CIHP]\d{3,}", role.get("note","")):

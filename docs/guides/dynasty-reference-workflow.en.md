@@ -12,7 +12,7 @@ The screen-reference lookup requirements below apply to screen matching and reco
 2. **Review the whole outfit and catalog its parts.** Check dominant and accent colors on the body, collar, and sleeves, layering, sheen, hair, headwear, ornaments, and shoes. Preserve visible color and fabric distinctions even in plain clothes. Remove bodies and stands. Shoes may remain. Compare shoes only when visible in both the asset and existing still. Earlier reviews need not reopen for footwear alone.
 3. **Deduplicate within each dynasty.** Compare seasonal sets for the same role and purpose side by side using their front views. Keep one design when collar, opening, sleeves, silhouette, layers, and status markers closely match. Record applicable seasons as tags. Keep another design when an independent jacket, armor, fur collar, or thick lining visibly changes its construction. Color, season names, or differences in prompt wording alone do not justify another set.
 4. **Keep the best representative.** Prefer the closest source match with a complete front view and legible details. Migrate role links and verified seasonal and period references before removing redundant entries and their exclusive files. Record retired-to-retained IDs and verify files and role coverage. Apply step 6 if stills are unavailable.
-5. **Resolve findings in the same batch.** For clothing, innerwear, hair, headwear, and poses, edit or replace confirmed errors in palette, structure, combination, action, or presentation. Merge or remove redundant designs under step 4. For a representative role or use with no suitable reusable asset, produce and catalog the missing set. The original garment workflow delivered four individual views. Use the current delivery specification above for newly generated views and pose angles. Seasonal tag counts alone do not justify production.
+5. **Resolve findings in the same batch.** For clothing, hair, headwear, and poses, edit or replace confirmed errors in palette, structure, combination, action, or presentation. Merge or remove redundant designs under step 4. For a representative role or use with no suitable reusable asset, produce and catalog the missing set. The original garment workflow delivered four individual views. Use the current delivery specification above for newly generated views and pose angles. Seasonal tag counts alone do not justify production.
 6. **Review the delivered result.** With limited or no direct stills, consult period objects or images, similar roles and uses, then verified comparable library assets, in that order. Compare the front images and resolve the entry by retaining, editing, merging, or removing it. Record inferred details, reasons, and actual sources as a creative inference. Keep a matching image, revise a discrepant one, or generate a representative missing design. Missing stills alone need not leave a case open. Inspect each delivered angle, update the catalog, role links, review status, and previews, then check image paths and coverage. Report actual replacements, additions, merges, deletions, and reasons for outstanding checks separately.
 
 **After completing the item-by-item audit**, compare the same role across periods. Match age, purpose, cut, wearing method, status markers, and accessories against each period’s sources. Mark a representative design as shared only for verified periods. Keep distinct rank badges, crowns, hairstyles, or ritual elements. If the garment is shared but the cap differs, merge only the garment.
@@ -21,13 +21,12 @@ The screen-reference lookup requirements below apply to screen matching and reco
 
 The rules incorporate the 2026-11-09 Tang review of duplicates, seasons, child proportions, monastic clothing, and headwear for major roles. “Organize Song using the Tang approach” requests a plan. “Generate the first Song batch using the Tang approach” requests inventory followed by the authorized batch. The assistant follows the workflow. The gallery’s separate generation workbench is described in the [README](../../README.en.md).
 
-Build a character from period and region, role/gender/age, occasion and season, shared innerwear, compatible outerwear, hair or headwear, and pose with optional props. Roles link components. Catalog images represent distinct designs.
+Build a character from period and region, role/gender/age, occasion and season, compatible clothing, hair or headwear, and pose with optional props. Roles link components. Catalog images represent distinct designs.
 
 | Component | Reason to create a set | Reuse rule | Presentation |
 | --- | --- | --- | --- |
 | Outer garment | Distinct silhouette, cut, layering, protection, or ceremonial structure | Share across roles and colors | Clothing alone, preserving gender and child proportions |
-| Inner garment | Collar, sleeves, length, undertrousers or underskirt, ties | Share across roles, ranks, and seasons | Standalone innerwear, label wearing examples separately |
-| Crown, cap, helmet | Documented period, role, occasion, or rank distinction | Share where appropriate across roles and seasons | Object alone without face, neck, or shoulders |
+| Crown, cap, helmet | Documented period, role, occasion, or rank distinction | Share where appropriate across roles and seasons | Shown with the hairstyle, without face, neck, or shoulders |
 | Bun and ornaments | Hair construction, age, everyday/work/ceremonial use | A new face or hair color alone adds no style | Hair and ornaments without skin or support |
 | Pose and props | Distinct action or practical need | Reuse with different outfits | Select separately from garments and headwear |
 
@@ -41,7 +40,7 @@ This guide directs a human or assistant. The website does not authenticate histo
 
 ## Color and materials for newly made clothing
 
-Follow the [role-based palette guidance](../../.agents/skills/hanfu-asset-library/SKILL.en.md) for clothing and inner layers. For original photographic designs, assign lively colors to visible garment pieces according to period, role, occasion and material. For specified screen looks, ceremonial uniforms and artifact reconstructions, retain documented colors and insignia and record the character, visible pieces and source. Retain the existing ID when revising colors.
+Follow the [role-based palette guidance](../../.agents/skills/hanfu-asset-library/SKILL.en.md) for clothing. For original photographic designs, assign lively colors to visible garment pieces according to period, role, occasion and material. For specified screen looks, ceremonial uniforms and artifact reconstructions, retain documented colors and insignia and record the character, visible pieces and source. Retain the existing ID when revising colors.
 
 ## 1. Define period and sources
 
@@ -86,11 +85,7 @@ Several seasonal plans can cite one ID and describe layers added or removed. Che
 
 ### Inner garments
 
-Share inner layers by cut. Distinguish short and long inner shirts, collars, sleeves, ties, undertrousers, underskirts, and wrapped garments. Document genuinely different insulation or protection as a functional design.
-
-Inspect a *dudou* separately. Its front chest-and-abdomen panel, neck tie, and rear waist ties differ from a long apron over an inner shirt and from the Song chest wrap. Establish period and structure first. Plan child sizes where necessary. Embroidery and color alone do not create new cuts. I011 is a creative long apron-style layer and does not establish coverage of a standalone *dudou*. Evidence for one Qing design has a limited historical scope. [National Museum of China research](https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_36509.shtml)
-
-Label wearing examples separately. An inner shirt tucked into a skirt waist illustrates styling. An ornate complete outer ensemble mislabeled as innerwear should not be retained as core underwear. Where needed, create fully covering templates in child proportions.
+Describe inner shirts, undertrousers, and underskirts as layers in the garment design or outfit notes. Record collars, sleeves, and ties where they affect how the pieces fit together.
 
 ### Hair, headwear, and poses
 
@@ -114,7 +109,7 @@ Check wearing space before combining a bun and headpiece. Older hairstyle refere
 
 1. Inventory catalog entries, images, and earlier curation lists. Identify existing, questionable, and genuinely absent designs.
 2. Map representative roles and standard gender options to distinct cuts. Mark each candidate for reuse, addition, or deferral with a reason.
-3. Prioritize missing basic cuts and shared innerwear, followed by distinctive ceremonial, occupational, military, and seasonal constructions. Add exceptional roles, child sizes, or screen variants as needed.
+3. Prioritize missing basic cuts, followed by distinctive ceremonial, occupational, military, and seasonal constructions. Add exceptional roles, child sizes, or screen variants as needed.
 4. Follow the requested scope and count. When generation is authorized without a count, use 4–8 distinct sets per batch. Planning or summary requests deliver a plan only.
 5. Compare completed sets with the library. Fix quality problems before adding more. A duplicate does not need more colors, seasonal labels, or gender variants.
 6. Continue with the next distinct gaps on the authorized list. Completion of one batch does not extend its scope to other dynasties or roles.
@@ -125,7 +120,7 @@ The planning table may use fields beyond those supported by the catalog.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | To assign | Selected subperiod | Narrow-sleeved short work top | Adult male | Shop attendant, servant | Daily work in spring/summer | Check existing | Reuse if there is no structural distinction | Source or question to verify | Unproduced |
 
-Record seasonal plans separately as role/gender/occasion/season → inner ID + outer ID + compatible overlayer + hair ID + pose ID. A complete text plan may reuse a small number of images.
+Record seasonal plans separately as role/gender/occasion/season → garment ID + layering notes + compatible overlayer + hair ID + pose ID. A complete text plan may reuse a small number of images.
 
 ## 5. Image acceptance and counting
 
@@ -134,7 +129,7 @@ Record seasonal plans separately as role/gender/occasion/season → inner ID + o
 - Compare collars, ties, cuffs, layers, colors, motifs, and proportions across angles, then compare silhouettes against similar catalog entries.
 - Preserve originals, actual prompts, sources, and crop records. Distinguish unproduced, awaiting crop, awaiting inspection, and view-reviewed. Record historical verification separately.
 - Default to traceable archival and replacement mappings when curating. When permanent deletion is expressly requested, remove corresponding originals, crops, and old overviews, retaining minimal replacement and deletion records. A proposed cut is only a recommendation until executed.
-- Count roles covered, distinct outer garments, shared innerwear, head assets, actual view files, reuse links, repairs, and assets still to generate. Keep planned, recommended, imported, and approved counts separate.
+- Count roles covered, distinct garments, head assets, actual view files, reuse links, repairs, and assets still to generate. Keep planned, recommended, imported, and approved counts separate.
 - Count a set once across all its role and season references. The old multiplied role matrix is unsuitable as a completion denominator.
 
 ## 6. Tang example and retained sets
@@ -172,7 +167,7 @@ The batch used 26 gender-specific categories. Keep category order stable across 
 
 A dash marks a gender category absent from this inventory. Long everyday and short work robes share a monastic category while remaining structurally distinct. Ritual robes are separate. Always check child proportions and add seasonal variants only for visible structural differences.
 
-### Shared inner layers
+### Inner layers in the early Tang batch
 
 | Gender | ID | Retained design |
 | --- | --- | --- |
@@ -184,7 +179,7 @@ A dash marks a gender category absent from this inventory. Long everyday and sho
 | Female | I007 | Side-tied wrapped inner layer |
 | Female | I094 | Wearing example with the inner shirt tucked into the skirt waist |
 
-All seven were shared across seasons. Verify period-specific construction and terminology before reusing them for another dynasty. I016 and I136 were both retained after a proposed consolidation.
+These seven entries document an early batch. The current catalog describes inner layers in outfit notes.
 
 ### Hairstyles and headwear
 
@@ -212,9 +207,9 @@ These IDs describe Tang references. Reuse in other periods requires its own revi
 
 ## 7. Tool boundaries
 
-The role text in `src/roles.ts` and the historical role pages counted distinct outer garments and shared innerwear for Han, Tang, Song, Yuan, Ming, and Qing. Users could browse by gender and season. Purpose-specific clothing required an explicit match. `tools/next_role_task.cjs` skipped all six dynasties. The old matrix’s `remaining` and `next` fields describe an earlier inventory and should not drive new production.
+The role pages for Han, Tang, Song, Yuan, Ming, and Qing count available garments. Users can browse by gender and season. Purpose-specific clothing required an explicit match. `tools/next_role_task.cjs` skipped all six dynasties. The old matrix’s `remaining` and `next` fields describe an earlier inventory and should not drive new production.
 
-Tang outerwear uses `seasons`, innerwear uses `season_scope: "不分季节"`, and garment-only images use `presentation: "garment-only"`. Song converted 18 retained sets and added 25 major-role assets. Empty seasonal filters describe applicability. Han shared cuts cover the major structures in scope. Song, Yuan, and Ming were curated at the user’s request. Song and Ming removed obsolete images permanently. Deleted IDs were reserved and existing Tang archives were unaffected at that stage.
+Tang outerwear uses `seasons`, and garment-only images use `presentation: "garment-only"`. Song converted 18 retained sets and added 25 major-role assets. Empty seasonal filters describe applicability. Han shared cuts cover the major structures in scope. Song, Yuan, and Ming were curated at the user’s request. Song and Ming removed obsolete images permanently. Deleted IDs were reserved and existing Tang archives were unaffected at that stage.
 
 The [Song example](song-character-reference.en.md) supplies role and styling leads. Consolidate its rows before selecting the next batch.
 
@@ -224,12 +219,12 @@ For each dynasty, deliver six parts in order.
 
 1. **Period brief.** Dynasty, subperiod, region, sources, and any out-of-period or screen-specific titles.
 2. **Role coverage.** Roles, standard gender options, ages, occasions, reusable cuts, headwear types, and status restrictions. Cover the five major role groups, religious figures, and children.
-3. **Asset lists.** Separate outerwear, shared innerwear, and head assets. Record construction, evidence and open questions, meaningful differences, existing IDs, reuse/add/defer decisions, and image status.
-4. **Seasons and combinations.** List verified seasons and candidates for each outer category. Inner layers are season-independent. Give at least one compatible combination for each major role and seasonal alternatives where applicable.
+3. **Asset lists.** List garments and head assets separately. Record construction, evidence and open questions, meaningful differences, existing IDs, reuse/add/defer decisions, and image status.
+4. **Seasons and combinations.** List verified seasons and candidates for each outer category. Record inner layers in outfit notes. Give at least one compatible combination for each major role and seasonal alternatives where applicable.
 5. **Batch queue.** Order genuine gaps by priority. Use 4–8 sets or the user’s count. Check views and duplicates before starting the next batch.
-6. **Acceptance counts.** Report role coverage, outer and inner sets, head sets, actual views, gaps, repairs, and archived replacements. Assess image quality, object-only presentation, and historical evidence independently.
+6. **Acceptance counts.** Report role coverage, garment sets, head sets, actual views, gaps, repairs, and archived replacements. Assess image quality, object-only presentation, and historical evidence independently.
 
-Combination fields are dynasty/subperiod, role, gender/age, occasion, season, inner ID, outer ID, optional overlayer, bun/headwear ID, optional pose/prop, compatibility limits, and gaps. Assign a plan ID to unproduced items. Mark hidden or built-in layers to prevent double layering. A combination record describes a proposal until the portrait has been generated.
+Combination fields are dynasty/subperiod, role, gender/age, occasion, season, garment ID, layering notes, optional overlayer, bun/headwear ID, optional pose/prop, compatibility limits, and gaps. Assign a plan ID to unproduced items. Mark hidden or built-in layers to prevent double layering. A combination record describes a proposal until the portrait has been generated.
 
 Copyable request:
 
@@ -241,9 +236,9 @@ Follow docs/guides/dynasty-reference-workflow.en.md and use the Tang curation me
 1. Inventory the catalog and historical sources. Define a representative subperiod and region. Select major roles and standard gender options under the period’s institutions. Avoid multiplying exceptions or copying Tang cuts, quotas, or assets.
 2. Deliver the period brief, role coverage, asset lists, seasons and combinations, batch queue, and acceptance counts. Cover court, government and military, public life, households, fictional adventurers, religious figures, and children.
 3. Classify outerwear by cut and use. Reuse across colors, titles, and season labels. Keep seasonal categories stable. Add sets for visible layering, warmth, protection, or ceremonial distinctions. Record empty matches without borrowing unrelated garments.
-4. Share innerwear by gendered cut, collar, sleeves, length, and skirt or trouser structure across roles and seasons. Label wearing examples. Preserve child proportions and reuse adult cuts for older adults where suitable.
+4. Check collar, sleeves, length, and skirt or trouser structure when describing how layers fit together. Label wearing examples. Preserve child proportions and reuse adult cuts for older adults where suitable.
 5. Cover rulers, heirs and princes, officials, soldiers, court women, workers, religious figures, travelers, dancers, and musicians. Distinguish ordinary and ceremonial use. Share headwear by purpose and simplify hairstyles by structure and age.
-6. Show clothing alone without skin or stands. Show crowns, hats, and helmets individually and buns as hair and ornaments. Select clothing, head assets, pose, and props separately. Check period, identity, occasion, and physical layering.
+6. Show clothing alone without skin or stands. Show headwear and ornaments as worn with the hairstyle. Select clothing, head assets, pose, and props separately. Check period, identity, occasion, and physical layering.
 7. Deliver one front PNG per garment. Check framing, residual bodies, and duplicates. Label evidence, inference, and screen design separately. Retain actual prompts and sources. Follow the current asset specification for new pose views.
 8. When generation is authorized, default to 4–8 sets per batch unless otherwise specified. Inspect each batch before continuing within scope. A planning request delivers the plan only.
 9. Archive duplicates by default. If permanent deletion is requested, remove originals, crops, and old overviews and retain minimal replacement records. Report actual imports, reuse, repairs, gaps, and historical review status.
@@ -274,3 +269,5 @@ Han had 41 outer garments, 4 shared innerwear sets for adult and child male and 
 The mid-to-late Qing scope included 37 outer, 4 inner, and 11 head sets, plus 12 Ming/Qing shared Buddhist and Daoist garments and one Daoist crown. The 39 roles and 52 standard gender options describe this collection. Distinguish Banner women’s clothing from Han Chinese jackets and skirts or work clothes. Separate the emperor’s court robe, empress’s court ensemble, imperial family festive robes, and women’s ornate informal dress. Civil badge jackets use a first-rank crane example. Military jackets use a second-rank lion example from after the Kangxi era. The Ming first-/second-rank lion rule does not carry over.
 
 Summer and winter hats have distinct structures and can use `seasons` in role filters. A red finial alone cannot identify rank. Check physical compatibility of the *liangbatou* hairstyle, *dianzi* headdress, and court crown. Men’s queues do not apply to Buddhist or Daoist roles. Shared child twin buns map only to Qing Han Chinese girls. Boys’ informal caps must fit child proportions. Shared religious garments represent structural reuse within the creative library. They imply no equivalence of religious schools or ranks. Performer assets cover daily or rehearsal wear. Research stage costumes by production and operatic tradition.
+
+Follow the [same-cut variant selection rules](../../.agents/skills/hanfu-asset-library/SKILL.en.md#selecting-same-cut-garment-variants) for list order, occupational dress, plain references and distinctive textile designs.

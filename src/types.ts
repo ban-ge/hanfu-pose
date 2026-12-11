@@ -1,5 +1,6 @@
-export type Kind = 'pose' | 'inner' | 'costume' | 'head';
+export type Kind = 'pose' | 'costume' | 'head';
 export type Angle = 'front' | 'diag' | 'side' | 'back' | 'high' | 'low';
+export type Colorway = { label: string; image: string; thumbnail: string; recolorable?: boolean };
 export type ReferenceItem = {
   id: string;
   display_code: string;
@@ -31,16 +32,18 @@ export type ReferenceItem = {
   prompt?: string;
   example?: string;
   exampleFull?: string;
+  colorways?: Colorway[];
   view_files: Partial<Record<Angle, string>>;
 };
-export type Choice = { item: ReferenceItem; angle: Angle };
+export type Choice = { item: ReferenceItem; angle: Angle; colorway?: Colorway };
+export const choiceImage = (choice: Choice) => choice.colorway?.image ?? choice.item.view_files[choice.angle];
 export type ChoiceSlot = 'pose' | 'costume' | 'head';
 export type ReferenceChoices = Partial<Record<ChoiceSlot, Choice>>;
 export const choiceSlots: ChoiceSlot[] = ['pose', 'costume', 'head'];
 export const slotLabels: Record<ChoiceSlot, string> = { pose: '姿势', costume: '服饰', head: '发型配饰' };
-export const choiceSlot = (item: ReferenceItem): ChoiceSlot => item.kind === 'inner' ? 'costume' : item.kind;
+export const choiceSlot = (item: ReferenceItem): ChoiceSlot => item.kind;
 export const matchesEra = (item: ReferenceItem, era: string) => era === 'all' || item.era === era || (item.era === '通用' && (!item.applicable_eras || item.applicable_eras.includes(era)));
-export const kindLabels: Record<Kind, string> = { pose: '姿势', inner: '内衣内衬', costume: '服装', head: '发型头饰' };
+export const kindLabels: Record<Kind, string> = { pose: '姿势', costume: '服装', head: '发型头饰' };
 export const viewLabels: Record<Angle, string> = { front: '正面', diag: '斜侧', side: '侧面', back: '背面', high: '俯拍', low: '仰拍' };
 export const angles = Object.keys(viewLabels) as Angle[];
 export const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path}`;

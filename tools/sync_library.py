@@ -23,7 +23,7 @@ if len(ids) != len(set(ids)) or set(ids) != set(originals):
 
 for row in rows:
     item = originals[row['id']]
-    group = {'costume': 'garment', 'inner': 'garment', 'head': 'head', 'pose': 'pose'}[row['kind']]
+    group = {'costume': 'garment', 'head': 'head', 'pose': 'pose'}[row['kind']]
     images = item['files' if group == 'pose' else 'views']
     angles = {Path(key).stem for key in row['image_keys']}
     if group == 'pose':

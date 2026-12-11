@@ -4080,6 +4080,81 @@
         "example": "assets/pose/P203/example.jpg"
       },
       "display_code": "P-QIN-001"
+    },
+    {
+      "id": "P204",
+      "name": "披风·迎镜轻旋",
+      "kind": "pose",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "右脚前踏承重、左脚跟轻抬，身体向右拧回正面看镜头，双臂自然低展开，披风尾向人物左侧的画面右方飞出。",
+      "pose_category": "户外游艺",
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "files": {
+        "front": "assets/pose/P204/front.jpg",
+        "diag": "assets/pose/P204/diag.jpg",
+        "side": "assets/pose/P204/side.jpg",
+        "high": "assets/pose/P204/high.jpg",
+        "low": "assets/pose/P204/low.jpg",
+        "example-full": "assets/pose/P204/example-full.jpg",
+        "example": "assets/pose/P204/example.jpg"
+      },
+      "display_code": "P-GEN-163"
+    },
+    {
+      "id": "P205",
+      "name": "披风·侧行回眸",
+      "kind": "pose",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "人物向画面右侧迈开一步，左脚在前承重，后脚脚尖蹬地，肩头回转望镜头，双手自然前后摆，披风从肩后拖向画面左方形成长弧。",
+      "pose_category": "户外游艺",
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "files": {
+        "front": "assets/pose/P205/front.jpg",
+        "diag": "assets/pose/P205/diag.jpg",
+        "side": "assets/pose/P205/side.jpg",
+        "high": "assets/pose/P205/high.jpg",
+        "low": "assets/pose/P205/low.jpg",
+        "example-full": "assets/pose/P205/example-full.jpg",
+        "example": "assets/pose/P205/example.jpg"
+      },
+      "display_code": "P-GEN-164"
+    },
+    {
+      "id": "P206",
+      "name": "披风·扬角收步",
+      "kind": "pose",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": null,
+      "summary": "双脚前后错开稳立，左手在肩高轻执披风左角向左外甩开，右手自然垂在右髋旁，视线追随扬起的衣缘，披风如半扇腾起。",
+      "pose_category": "户外游艺",
+      "head_type": null,
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "files": {
+        "front": "assets/pose/P206/front.jpg",
+        "diag": "assets/pose/P206/diag.jpg",
+        "side": "assets/pose/P206/side.jpg",
+        "high": "assets/pose/P206/high.jpg",
+        "low": "assets/pose/P206/low.jpg",
+        "example-full": "assets/pose/P206/example-full.jpg",
+        "example": "assets/pose/P206/example.jpg"
+      },
+      "display_code": "P-GEN-165"
     }
   ]
 }

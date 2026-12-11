@@ -3,7 +3,7 @@ import { ImageIcon, LoaderCircle } from 'lucide-react';
 import { PortraitUpload } from './PortraitUpload';
 import { buildHanfuPrompt, mistPinkStyling } from '../hanfu-prompt';
 import { sizes, models, ratios, resolutions, qualities, type Ratio, type Resolution, type Quality } from '../image-options';
-import { assetUrl, choiceSlots, type ReferenceChoices } from '../types';
+import { choiceImage, assetUrl, choiceSlots, type ReferenceChoices } from '../types';
 
 type ImageConfig = { base: string; model: string; key: string; ratio?: Ratio; resolution?: Resolution; quality?: Quality };
 const configStorageKey = 'hanfu-pose.image-service.v1';
@@ -52,7 +52,7 @@ async function generate(base: URL, key: string, model: string, size: string, qua
   for (const slot of choiceSlots) {
     const choice = choices[slot];
     if (!choice) continue;
-    const path = choice.item.view_files[choice.angle];
+    const path = choiceImage(choice);
     if (!path) throw new Error('缺少已选视角的参考图。');
     const response = await fetch(assetUrl(path));
     if (!response.ok) throw new Error('参考图读取失败，请重新选择。');
@@ -105,7 +105,7 @@ export function GenerateImage({ choices, scene, onSceneChange, children }: { chi
   const selected = choiceSlots.flatMap(slot => choices[slot] ? [choices[slot]] : []);
   const total = selected.length + portraits.length;
   const prompt = buildHanfuPrompt([
-    ...selected.map(({ item, angle }) => ({ kind: item.kind, angle })),
+    ...selected.map(({ item, angle, colorway }) => ({ kind: item.kind, angle, recolorable: colorway?.recolorable })),
     ...portraits.map(() => null),
   ], identity, scene, ratio);
   const ready = Boolean(choices.pose && choices.costume);

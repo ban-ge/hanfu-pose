@@ -17,13 +17,13 @@ with source.open('rb') as stream:
 if not header.startswith(b'\x89PNG\r\n\x1a\n') or header[12:16] != b'IHDR' or struct.unpack('>II', header[16:24]) != (900, 1600):
     raise ValueError('Expected a 900 × 1600 front PNG')
 kind = payload['kind']
-if kind not in ('inner', 'costume'):
+if kind != 'costume':
     raise ValueError('Unsupported garment type')
 catalog_path = ROOT / 'data/catalog.json'
 catalog = json.loads(catalog_path.read_text())
 index_path = ROOT / 'data/garment-images.json'
 index = json.loads(index_path.read_text())
-prefix = 'I' if kind == 'inner' else 'C'
+prefix = 'C'
 ids = {item['id'] for item in catalog['items']}
 ids.update(path.stem for path in (ROOT / 'assets' / kind).iterdir())
 n = max((int(i[1:]) for i in ids if re.fullmatch(prefix + r'\d+', i)), default=0) + 1
@@ -33,7 +33,7 @@ view_dir.mkdir()
 target = view_dir / 'front.png'
 shutil.copyfile(source, target)
 front = str(target.relative_to(ROOT))
-name = f"{payload['era']}风{payload['role']}{payload['gender']}{payload['season']}季{'内衬' if kind == 'inner' else '外衣'}"
+name = f"{payload['era']}风{payload['role']}{payload['gender']}{payload['season']}季外衣"
 latest = json.loads(catalog_path.read_text())
 if any(item['id'] == ident for item in latest['items']):
     raise FileExistsError(f'Catalog changed while importing {ident}; generated files retained')

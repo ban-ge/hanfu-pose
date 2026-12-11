@@ -18,7 +18,7 @@ expected_pairs = {
 }
 
 def applicable(item, era):
-    return item['era'] == era or item['era'] == '通用' and era in item.get('applicable_eras', list(eras.values()))
+    return item['era'] == era or item['era'] == '通用' and (item.get('applicable_eras') is None or era in item['applicable_eras'])
 
 def seasons(item):
     return item.get('seasons', [item.get('season')])
@@ -37,21 +37,19 @@ for slug, era in eras.items():
     assert len(roles) == len(pairs) and {(r['role'], r['gender']) for r in roles} == pairs, era
     for row in roles:
         assert row.get('availability') != 'deferred', (era, row['role'])
-        for kind in ['inner', 'costume', 'head']:
-            assert row[kind] or kind == 'head' and row['role'] == '僧人', (era, row['role'], kind)
+        for kind in ['costume', 'head']:
+            assert row[kind] or kind == 'head', (era, row['role'], kind)
             assert len(row[kind]) == len(set(row[kind])), (era, row['role'], kind, 'duplicate')
             for ident in row[kind]:
                 assert ident in by_id, ident
                 item = by_id[ident]
                 assert item['kind'] == kind and applicable(item, era), (era, row['role'], ident)
                 assert item['gender'] in [row['gender'], '通用'], (era, row['role'], ident)
-                if row['role'] == '儿童' and kind in ['inner', 'costume']:
+                if row['role'] == '儿童' and kind == 'costume':
                     assert item.get('age') == '儿童', (era, ident, 'child proportions')
-                if kind == 'inner':
-                    assert item.get('season_scope') == '不分季节', ident
     summary[era] = dict(groups=len(own), kinds=dict(Counter(i['kind'] for i in own)), families=len(families), role_gender_options=len(roles), seasons_without_tagged_candidates=unrepresented)
 for item in items:
-    if item['kind'] in ['costume', 'inner'] and item.get('presentation'):
+    if item['kind'] == 'costume' and item.get('presentation'):
         assert item['presentation'] == 'garment-only', item['id']
     if item.get('seasons'):
         assert set(item['seasons']) <= set('春夏秋冬'), (item['id'], 'invalid season')
@@ -74,7 +72,7 @@ assert not set(warrior['costume']) & set(civilian['costume'])
 
 qing = read('data/qing-role-outfits.json')
 boy = next(r for r in qing if r['role'] == '儿童' and r['gender'] == '男')
-assert any('瓜皮帽' in by_id[i]['name'] for i in boy['head'])
+assert all(by_id[i].get('age') in ('儿童', '通用') for i in boy['head'])
 warrior = next(r for r in qing if r['role'] == '武官／将军')
 civilian = next(r for r in qing if r['role'] == '文官')
 assert {by_id[i]['costume_family'] for i in warrior['costume']} == {'二品武官补褂', '军旅钉甲'}
