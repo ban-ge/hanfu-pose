@@ -4,7 +4,7 @@
 
 ## Originals and indexes
 
-`assets/` holds downloadable originals and sample portrait thumbnails. The React gallery reads `data/catalog.json` for names, styling notes, materials, sources, and image paths. Three public indexes serve external consumers. The garment index lists clothing and colorways. Hairstyles and headwear share the head index. The pose index lists camera angles and sample portraits. [Counts and index links](../README.en.md)
+`assets/` holds originals, thumbnails, and pose previews. Each angle uses a 90 × 160 thumbnail and a 360 × 640 preview. Zoom, downloads, and generation use the 900 × 1600 original. The React gallery reads `data/catalog.json` for names, styling notes, materials, sources, and image paths. Three public indexes serve external consumers. The garment index lists clothing and colorways. Hairstyles and headwear share the head index. The pose index lists camera angles and sample portraits. [Counts and index links](../README.en.md)
 
 The stable `id` connects originals, role mappings, and records on the generation site. The searchable `display_code` has a separate sequence for each category and period. Read paths from the index because some directories have style suffixes. Role mappings reference stable IDs and need review when an asset changes period, merges, or retires.
 

@@ -65,6 +65,8 @@ for row in rows:
     entry.update(image=views['front'], view_files=views, views=[labels[key] for key in views])
     if 'example' in files:
         entry.update(example=files['example'], exampleFull=files['example-full'])
+    if row.get('isNew'):
+        entry['isNew'] = True
     current.append(entry)
 
 catalog_path.write_text(json.dumps({**catalog, 'items': current}, ensure_ascii=False, indent=2) + '\n')

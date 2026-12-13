@@ -2517,6 +2517,253 @@
       "views": {
         "front": "assets/head/H189/front.png"
       }
+    },
+    {
+      "id": "H190",
+      "name": "通用·蜻蜓花穗横环髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "中分蓬鬓上方横叠数道发环，髻前别金珠细链。画面右侧以浅绿蜻蜓簪、粉色珠花和一束长绿穗点睛。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-014",
+      "views": {
+        "front": "assets/head/H190/front.png"
+      }
+    },
+    {
+      "id": "H191",
+      "name": "通用·花蝶叠环半披发",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "发顶叠挽高环，两侧低卷，余发分束垂下。粉蓝绢花间停一只蓝蝶，细金链串珍珠垂在鬓侧。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-015",
+      "views": {
+        "front": "assets/head/H191/front.png"
+      }
+    },
+    {
+      "id": "H192",
+      "name": "通用·金团花齐刘海双垂环髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "齐额厚刘海上方盘双髻，髻下各垂一个弧形发环。正中簪金色团花，两侧小花串起细珠链。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-016",
+      "views": {
+        "front": "assets/head/H192/front.png"
+      }
+    },
+    {
+      "id": "H193",
+      "name": "通用·弧链额帘斜簪盘髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "额前金花下叠两道弧链与一排小金叶，发卷贴鬓收拢。镂空扇形钗下斜插长簪，簪尾分垂金铃长链。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-017",
+      "views": {
+        "front": "assets/head/H193/front.png"
+      }
+    },
+    {
+      "id": "H194",
+      "name": "通用·彩珠花枝冠与额心坠",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "高盘髻前置镂空金花冠，额心细链垂一枚水滴珠。两鬓分插粉蓝花枝，长短彩珠链沿侧髻垂落。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-018",
+      "views": {
+        "front": "assets/head/H194/front.png"
+      }
+    },
+    {
+      "id": "H195",
+      "name": "通用·白花双鬓低束长发",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "发顶挽小环并缀白花，鬓前各留一缕细长直发。后发拢至颈后低束，发尾自然收尖。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-019",
+      "views": {
+        "front": "assets/head/H195/front.png"
+      }
+    },
+    {
+      "id": "H197",
+      "name": "通用·芙蓉珠网双环舞髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "上方双环高挽，正中簪粉紫色大绢花和浅紫羽饰。银枝与珠链沿两侧发卷弧形串联，花心下垂一排水滴坠。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-020",
+      "views": {
+        "front": "assets/head/H197/front.png"
+      }
+    },
+    {
+      "id": "H198",
+      "name": "通用·翠珠金枝偏环高髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "齐额薄刘海，偏置的大环之上竖起嵌绿石的金枝，右鬓大金花下垂多股长步摇，左侧留一折齐短发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-021",
+      "views": {
+        "front": "assets/head/H198/front.png"
+      }
+    },
+    {
+      "id": "H200",
+      "name": "通用·红花金穗半挽披发",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "乌发中分半挽，额前一条细金链垂红珠。两侧红花夹金簪，长金穗与窄红绦沿直发垂落。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-022",
+      "views": {
+        "front": "assets/head/H200/front.png"
+      }
+    },
+    {
+      "id": "H201",
+      "name": "通用·金角红绒球双辫髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "双髻上各簪一枚上挑的金角形饰件，根部绕白绒，点缀红绒球与金珠。薄刘海下留两条细辫，辫尾结红穗。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-023",
+      "views": {
+        "front": "assets/head/H201/front.png"
+      }
+    },
+    {
+      "id": "H202",
+      "name": "通用·金鸟交环髻与朱色垂带",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "两股细发高拱交叉，侧髻盘出圆环。金鸟花枝下配一对月牙形小梳，朱色窄带从后侧垂下。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-024",
+      "views": {
+        "front": "assets/head/H202/front.png"
+      }
+    },
+    {
+      "id": "H203",
+      "name": "通用·弧形金梳叠卷髻",
+      "kind": "head",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "偏分鬓发向后翻卷，弧形金梳沿高髻前缘插戴，两侧低叠发卷，鬓边月牙小钗与金叶短坠呼应。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-GEN-025",
+      "views": {
+        "front": "assets/head/H203/front.png"
+      }
+    },
+    {
+      "id": "H204",
+      "name": "宋风·白花盘髻与单侧长辫",
+      "kind": "head",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "深栗色发束盘成圆髻，白花与浅绿花苞点缀两侧。画面右侧一束长辫以绿绳系住，辫尾留一段直发。",
+      "pose_category": null,
+      "head_type": "hairstyle",
+      "costume_family": null,
+      "season_scope": null,
+      "seasons": [],
+      "display_code": "HS-SONG-016",
+      "views": {
+        "front": "assets/head/H204/front.png"
+      }
     }
   ]
 }

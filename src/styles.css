@@ -75,3 +75,17 @@ button[aria-pressed="true"] > .garment-thumb-icon {
 @media (pointer: coarse) {
   .card-action { min-width: 44px; min-height: 44px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-badge-glint { animation: atlas-glint 2.6s ease-in-out infinite; }
+  .atlas-badge-star { transform-origin: 10px 12px; animation: atlas-twinkle 2.6s ease-in-out infinite; }
+}
+@keyframes atlas-glint {
+  0% { transform: translateX(0); }
+  42%, 100% { transform: translateX(78px); }
+}
+@keyframes atlas-twinkle {
+  0%, 52%, 100% { transform: scale(1); }
+  14% { transform: scale(.55) rotate(-24deg); }
+  29% { transform: scale(1.15) rotate(14deg); }
+}

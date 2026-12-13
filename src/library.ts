@@ -1,9 +1,13 @@
 import catalog from '../data/catalog.json';
 import type { ReferenceItem } from './types';
 
-import { compareDisplayCodes } from './display-code';
+import { compareDisplayCodes, compareGarments, compareNewFirst, comparePoses } from './display-code';
 
-export const items = (catalog.items as ReferenceItem[]).slice().sort(compareDisplayCodes);
+export const items = (catalog.items as ReferenceItem[]).slice().sort((a, b) => {
+  if (a.kind !== b.kind) return compareDisplayCodes(a, b);
+  const compare = a.kind === 'pose' ? comparePoses : a.kind === 'costume' ? compareGarments : compareDisplayCodes;
+  return compareNewFirst(a, b) || compare(a, b);
+});
 
 export function displayTitle({ name: title, era }: ReferenceItem) {
   let name = title.replace(/（(?:影视参考|创作参考|创作款|写真款|纯头饰|无人物)(?:·创作参考)?）/g, "");

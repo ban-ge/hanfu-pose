@@ -18,7 +18,10 @@
       "head_type": null,
       "costume_family": "日常长衣",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-HAN-001",
       "colorways": [
         {
@@ -1014,7 +1017,7 @@
       "views": {
         "front": "assets/costume/C020-song-pure/front.png"
       },
-      "name": "通用男式·束腰短衫与收脚宽裤",
+      "name": "通用男式·束腰短衫与平口宽裤",
       "era": "通用",
       "gender": "男",
       "age": "成年",
@@ -1022,7 +1025,7 @@
         "宋",
         "元"
       ],
-      "summary": "纯服装 · 束腰短衫与收脚宽裤 · 搭配黑色布鞋",
+      "summary": "藏青交领短衫、灰色布带与平口直筒裤，配黑布鞋",
       "pose_category": null,
       "head_type": null,
       "costume_family": "短衣工作装",
@@ -8444,40 +8447,6 @@
       ]
     },
     {
-      "id": "C183",
-      "kind": "costume",
-      "views": {
-        "front": "assets/costume/C183-season-pure/front.png"
-      },
-      "name": "清风·皇后朝服衣装·秋冬绵款",
-      "era": "清",
-      "gender": "女",
-      "age": "成年",
-      "applicable_eras": null,
-      "summary": "纯服装 · 皇后朝服衣装·秋冬绵款",
-      "pose_category": null,
-      "head_type": null,
-      "costume_family": "皇后朝服衣装",
-      "season_scope": null,
-      "seasons": [
-        "秋",
-        "冬"
-      ],
-      "display_code": "C-QING-004",
-      "colorways": [
-        {
-          "label": "团龙毛缘",
-          "image": "assets/costume/C183-season-pure/front.png",
-          "thumbnail": "assets/costume/C183-season-pure/colors/00-thumb.jpg"
-        },
-        {
-          "label": "立龙海水",
-          "image": "assets/costume/C183-season-pure/colors/01.png",
-          "thumbnail": "assets/costume/C183-season-pure/colors/01-thumb.jpg"
-        }
-      ]
-    },
-    {
       "id": "C184",
       "kind": "costume",
       "views": {
@@ -10320,7 +10289,10 @@
       "head_type": null,
       "costume_family": "袄裙",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-QING-035",
       "colorways": [
         {
@@ -10371,7 +10343,10 @@
       "head_type": null,
       "costume_family": "长衫马褂",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-QING-036",
       "colorways": [
         {
@@ -10422,7 +10397,10 @@
       "head_type": null,
       "costume_family": "袄裤",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-001",
       "colorways": [
         {
@@ -10473,7 +10451,11 @@
       "head_type": null,
       "costume_family": "学生装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
       "display_code": "C-ROC-002"
     },
     {
@@ -10492,7 +10474,11 @@
       "head_type": null,
       "costume_family": "旗袍",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
       "display_code": "C-ROC-003",
       "colorways": [
         {
@@ -10545,7 +10531,11 @@
       "head_type": null,
       "costume_family": "旗袍",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
       "display_code": "C-ROC-004",
       "colorways": [
         {
@@ -10598,7 +10588,9 @@
       "head_type": null,
       "costume_family": "旗袍",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "夏"
+      ],
       "display_code": "C-ROC-005",
       "colorways": [
         {
@@ -10651,7 +10643,10 @@
       "head_type": null,
       "costume_family": "中山装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-006",
       "colorways": [
         {
@@ -10704,7 +10699,10 @@
       "head_type": null,
       "costume_family": "西装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-007",
       "colorways": [
         {
@@ -10810,7 +10808,10 @@
       "head_type": null,
       "costume_family": "旗袍叠穿",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-009",
       "colorways": [
         {
@@ -10861,7 +10862,9 @@
       "head_type": null,
       "costume_family": "军服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "夏"
+      ],
       "display_code": "C-ROC-010"
     },
     {
@@ -10880,7 +10883,10 @@
       "head_type": null,
       "costume_family": "军服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-011"
     },
     {
@@ -10901,7 +10907,11 @@
       "head_type": null,
       "costume_family": "民间便装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
       "display_code": "C-ROC-012",
       "colorways": [
         {
@@ -10954,7 +10964,10 @@
       "head_type": null,
       "costume_family": "长衫",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-013",
       "colorways": [
         {
@@ -11005,7 +11018,10 @@
       "head_type": null,
       "costume_family": "警服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-014"
     },
     {
@@ -11026,7 +11042,11 @@
       "head_type": null,
       "costume_family": "军服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
       "display_code": "C-ROC-015"
     },
     {
@@ -11045,7 +11065,10 @@
       "head_type": null,
       "costume_family": "军服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-016"
     },
     {
@@ -11117,7 +11140,10 @@
       "head_type": null,
       "costume_family": "列宁装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-PRC-002",
       "colorways": [
         {
@@ -11168,7 +11194,10 @@
       "head_type": null,
       "costume_family": "中山装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-PRC-003",
       "colorways": [
         {
@@ -11219,7 +11248,10 @@
       "head_type": null,
       "costume_family": "工装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-PRC-004",
       "colorways": [
         {
@@ -11270,7 +11302,10 @@
       "head_type": null,
       "costume_family": "青年装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-PRC-005",
       "colorways": [
         {
@@ -11470,7 +11505,9 @@
       "head_type": null,
       "costume_family": "知青便装",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "夏"
+      ],
       "display_code": "C-PRC-010",
       "colorways": [
         {
@@ -11542,7 +11579,11 @@
       "head_type": null,
       "costume_family": "医护服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
       "display_code": "C-PRC-012"
     },
     {
@@ -11605,7 +11646,10 @@
       "head_type": null,
       "costume_family": "军服",
       "season_scope": null,
-      "seasons": [],
+      "seasons": [
+        "春",
+        "秋"
+      ],
       "display_code": "C-ROC-017"
     },
     {
@@ -13399,6 +13443,492 @@
           "thumbnail": "assets/costume/C297/colors/05-thumb.jpg"
         }
       ]
+    },
+    {
+      "display_code": "C-GEN-028",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "花瓣形弧边裹衣斜叠收褶，外搭绣边敞襟长纱衫。豆绿细绦绕系自然腰线，水青长裙的褶间露出浅粉裙幅。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "id": "C298",
+      "name": "花瓣褶裹衣与丁香纱衫裙",
+      "views": {
+        "front": "assets/costume/C298/front.png"
+      },
+      "colorways": [
+        {
+          "label": "丁香水青",
+          "image": "assets/costume/C298/front.png",
+          "thumbnail": "assets/costume/C298/colors/00-thumb.jpg"
+        },
+        {
+          "label": "烟蓝杏金",
+          "image": "assets/costume/C298/colors/01.png",
+          "thumbnail": "assets/costume/C298/colors/01-thumb.jpg"
+        },
+        {
+          "label": "梨白竹青",
+          "image": "assets/costume/C298/colors/02.png",
+          "thumbnail": "assets/costume/C298/colors/02-thumb.jpg"
+        },
+        {
+          "label": "绯茶鹅黄",
+          "image": "assets/costume/C298/colors/03.png",
+          "thumbnail": "assets/costume/C298/colors/03-thumb.jpg"
+        },
+        {
+          "label": "雾青胭脂",
+          "image": "assets/costume/C298/colors/04.png",
+          "thumbnail": "assets/costume/C298/colors/04-thumb.jpg"
+        },
+        {
+          "label": "藤紫冰蓝",
+          "image": "assets/costume/C298/colors/05.png",
+          "thumbnail": "assets/costume/C298/colors/05-thumb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C299",
+      "name": "明风·圆领大袖袍与织花褶裙",
+      "kind": "costume",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "圆领长袍内露立领，宽袖圆垂，侧襟系扣，袍下露出织花褶裙。蓝金山水配同纹裙，朱领团花款以金色垂穗点缀。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "圆领袍裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-MING-027",
+      "colorways": [
+        {
+          "label": "蓝金山水",
+          "image": "assets/costume/C299/front.png",
+          "thumbnail": "assets/costume/C299/colors/00-thumb.jpg"
+        },
+        {
+          "label": "朱领团花",
+          "image": "assets/costume/C299/colors/01.png",
+          "thumbnail": "assets/costume/C299/colors/01-thumb.jpg"
+        },
+        {
+          "label": "竹月青山",
+          "image": "assets/costume/C299/colors/02.png",
+          "thumbnail": "assets/costume/C299/colors/02-thumb.jpg"
+        },
+        {
+          "label": "绛雪红梅",
+          "image": "assets/costume/C299/colors/03.png",
+          "thumbnail": "assets/costume/C299/colors/03-thumb.jpg"
+        },
+        {
+          "label": "香芋银蝶",
+          "image": "assets/costume/C299/colors/04.png",
+          "thumbnail": "assets/costume/C299/colors/04-thumb.jpg"
+        },
+        {
+          "label": "杏金孔雀",
+          "image": "assets/costume/C299/colors/05.png",
+          "thumbnail": "assets/costume/C299/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C299/front.png"
+      }
+    },
+    {
+      "id": "C300",
+      "name": "月白斜缘纱衣与藤紫褶裙",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "乳白交领长纱衣镶冰蓝宽边，斜摆叠过膝下。藤紫腰封正中系白绦，裙脚露浅色绣履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-GEN-029",
+      "colorways": [
+        {
+          "label": "月白藤紫",
+          "image": "assets/costume/C300/front.png",
+          "thumbnail": "assets/costume/C300/colors/00-thumb.jpg"
+        },
+        {
+          "label": "水青梨花",
+          "image": "assets/costume/C300/colors/01.png",
+          "thumbnail": "assets/costume/C300/colors/01-thumb.jpg"
+        },
+        {
+          "label": "藤萝烟蓝",
+          "image": "assets/costume/C300/colors/02.png",
+          "thumbnail": "assets/costume/C300/colors/02-thumb.jpg"
+        },
+        {
+          "label": "朱砂杏雪",
+          "image": "assets/costume/C300/colors/03.png",
+          "thumbnail": "assets/costume/C300/colors/03-thumb.jpg"
+        },
+        {
+          "label": "竹露鹅黄",
+          "image": "assets/costume/C300/colors/04.png",
+          "thumbnail": "assets/costume/C300/colors/04-thumb.jpg"
+        },
+        {
+          "label": "月夜银兰",
+          "image": "assets/costume/C300/colors/05.png",
+          "thumbnail": "assets/costume/C300/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C300/front.png"
+      }
+    },
+    {
+      "id": "C301",
+      "name": "花影云纱平口系带长裙",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "平口花饰上衣叠穿轻透敞襟大袖，粉绦在腰前结成长带。立体叠花配粉白长褶，平绣花枝配青粉间色裙幅。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-GEN-030",
+      "colorways": [
+        {
+          "label": "粉白叠花",
+          "image": "assets/costume/C301/front.png",
+          "thumbnail": "assets/costume/C301/colors/00-thumb.jpg"
+        },
+        {
+          "label": "青粉绣枝",
+          "image": "assets/costume/C301/colors/01.png",
+          "thumbnail": "assets/costume/C301/colors/01-thumb.jpg"
+        },
+        {
+          "label": "海盐蓝铃",
+          "image": "assets/costume/C301/colors/02.png",
+          "thumbnail": "assets/costume/C301/colors/02-thumb.jpg"
+        },
+        {
+          "label": "杏橙山茶",
+          "image": "assets/costume/C301/colors/03.png",
+          "thumbnail": "assets/costume/C301/colors/03-thumb.jpg"
+        },
+        {
+          "label": "紫藤霜月",
+          "image": "assets/costume/C301/colors/04.png",
+          "thumbnail": "assets/costume/C301/colors/04-thumb.jpg"
+        },
+        {
+          "label": "青柠玉兰",
+          "image": "assets/costume/C301/colors/05.png",
+          "thumbnail": "assets/costume/C301/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C301/front.png"
+      }
+    },
+    {
+      "id": "C304",
+      "name": "魏晋风霞袖短罩叠裙",
+      "kind": "costume",
+      "era": "通用",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "朱色短袖衫配浅金织边，袖下叠出蓝紫薄绢与杏橙长垂袖。橙色短罩裙束长绦，水蓝长裙渐染浅杏。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "古风拍照套装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-GEN-032",
+      "colorways": [
+        {
+          "label": "朱杏天青",
+          "image": "assets/costume/C304/front.png",
+          "thumbnail": "assets/costume/C304/colors/00-thumb.jpg"
+        },
+        {
+          "label": "烟水海棠",
+          "image": "assets/costume/C304/colors/01.png",
+          "thumbnail": "assets/costume/C304/colors/01-thumb.jpg"
+        },
+        {
+          "label": "紫烟银杏",
+          "image": "assets/costume/C304/colors/02.png",
+          "thumbnail": "assets/costume/C304/colors/02-thumb.jpg"
+        },
+        {
+          "label": "朱樱雪竹",
+          "image": "assets/costume/C304/colors/03.png",
+          "thumbnail": "assets/costume/C304/colors/03-thumb.jpg"
+        },
+        {
+          "label": "青瓷兰草",
+          "image": "assets/costume/C304/colors/04.png",
+          "thumbnail": "assets/costume/C304/colors/04-thumb.jpg"
+        },
+        {
+          "label": "靛海金菊",
+          "image": "assets/costume/C304/colors/05.png",
+          "thumbnail": "assets/costume/C304/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C304/front.png"
+      }
+    },
+    {
+      "id": "C306",
+      "name": "明风·墨竹束带大袖衫与深碧裙",
+      "kind": "costume",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "浅青立领内衫以金扣相结，月白大袖罩衫绣疏竹。墨绿绦带束在外衫上，侧结双带与深碧织纹裙呼应。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "大袖衫裙",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "display_code": "C-MING-028",
+      "colorways": [
+        {
+          "label": "竹影深碧",
+          "image": "assets/costume/C306/front.png",
+          "thumbnail": "assets/costume/C306/colors/00-thumb.jpg"
+        },
+        {
+          "label": "雨过青山",
+          "image": "assets/costume/C306/colors/01.png",
+          "thumbnail": "assets/costume/C306/colors/01-thumb.jpg"
+        },
+        {
+          "label": "桃雨初晴",
+          "image": "assets/costume/C306/colors/02.png",
+          "thumbnail": "assets/costume/C306/colors/02-thumb.jpg"
+        },
+        {
+          "label": "紫藤新月",
+          "image": "assets/costume/C306/colors/03.png",
+          "thumbnail": "assets/costume/C306/colors/03-thumb.jpg"
+        },
+        {
+          "label": "金桂秋露",
+          "image": "assets/costume/C306/colors/04.png",
+          "thumbnail": "assets/costume/C306/colors/04-thumb.jpg"
+        },
+        {
+          "label": "丹枫雪鹤",
+          "image": "assets/costume/C306/colors/05.png",
+          "thumbnail": "assets/costume/C306/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C306/front.png"
+      }
+    },
+    {
+      "id": "C309",
+      "name": "明风·柳鹤立领长比甲与大袖衫",
+      "kind": "costume",
+      "era": "明",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "翠绿立领长比甲下摆渐浅，白鹤与垂柳沿襟展开，门襟平整，领口以小金扣收合。浅绿大袖自然垂落，衣下露鹅黄花裙。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "立领比甲裙装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-MING-029",
+      "colorways": [
+        {
+          "label": "柳翠鹅黄",
+          "image": "assets/costume/C309/front.png",
+          "thumbnail": "assets/costume/C309/colors/00-thumb.jpg"
+        },
+        {
+          "label": "霁蓝白鹭",
+          "image": "assets/costume/C309/colors/01.png",
+          "thumbnail": "assets/costume/C309/colors/01-thumb.jpg"
+        },
+        {
+          "label": "桃枝春燕",
+          "image": "assets/costume/C309/colors/02.png",
+          "thumbnail": "assets/costume/C309/colors/02-thumb.jpg"
+        },
+        {
+          "label": "紫玉兰绶",
+          "image": "assets/costume/C309/colors/03.png",
+          "thumbnail": "assets/costume/C309/colors/03-thumb.jpg"
+        },
+        {
+          "label": "月白丹枫",
+          "image": "assets/costume/C309/colors/04.png",
+          "thumbnail": "assets/costume/C309/colors/04-thumb.jpg"
+        },
+        {
+          "label": "金桂湖烟",
+          "image": "assets/costume/C309/colors/05.png",
+          "thumbnail": "assets/costume/C309/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C309/front.png"
+      }
+    },
+    {
+      "id": "C310",
+      "name": "宋风·玉蝶对襟长纱衫与青裙",
+      "kind": "costume",
+      "era": "宋",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "浅黄对襟长衫镶水绿织边，内搭鹅黄绣花抹胸。豆绿裙腰缀一枚浅玉蝶坠，长褶层叠晕染至青白。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "对襟长衫裙装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-SONG-028",
+      "colorways": [
+        {
+          "label": "鹅黄水碧",
+          "image": "assets/costume/C310/front.png",
+          "thumbnail": "assets/costume/C310/colors/00-thumb.jpg"
+        },
+        {
+          "label": "海棠青瓷",
+          "image": "assets/costume/C310/colors/01.png",
+          "thumbnail": "assets/costume/C310/colors/01-thumb.jpg"
+        },
+        {
+          "label": "霜蓝银竹",
+          "image": "assets/costume/C310/colors/02.png",
+          "thumbnail": "assets/costume/C310/colors/02-thumb.jpg"
+        },
+        {
+          "label": "桂子藕荷",
+          "image": "assets/costume/C310/colors/03.png",
+          "thumbnail": "assets/costume/C310/colors/03-thumb.jpg"
+        },
+        {
+          "label": "枫叶杏红",
+          "image": "assets/costume/C310/colors/04.png",
+          "thumbnail": "assets/costume/C310/colors/04-thumb.jpg"
+        },
+        {
+          "label": "柳烟茶白",
+          "image": "assets/costume/C310/colors/05.png",
+          "thumbnail": "assets/costume/C310/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C310/front.png"
+      }
+    },
+    {
+      "id": "C311",
+      "name": "唐风·桃纱披帛与间色齐胸裙",
+      "kind": "costume",
+      "era": "唐",
+      "gender": "女",
+      "age": "成年",
+      "applicable_eras": [],
+      "summary": "桃粉薄纱长衫叠穿黄绿间色齐胸裙，青色织花裙头垂两条黄绦。明黄披帛从背后绕至双臂外侧，裙下微露绣履。",
+      "pose_category": null,
+      "head_type": null,
+      "costume_family": "披帛齐胸裙装",
+      "season_scope": null,
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "display_code": "C-TANG-085",
+      "colorways": [
+        {
+          "label": "桃纱明黄",
+          "image": "assets/costume/C311/front.png",
+          "thumbnail": "assets/costume/C311/colors/00-thumb.jpg"
+        },
+        {
+          "label": "牡丹绯碧",
+          "image": "assets/costume/C311/colors/01.png",
+          "thumbnail": "assets/costume/C311/colors/01-thumb.jpg"
+        },
+        {
+          "label": "晴空梨雪",
+          "image": "assets/costume/C311/colors/02.png",
+          "thumbnail": "assets/costume/C311/colors/02-thumb.jpg"
+        },
+        {
+          "label": "葡萄烟霞",
+          "image": "assets/costume/C311/colors/03.png",
+          "thumbnail": "assets/costume/C311/colors/03-thumb.jpg"
+        },
+        {
+          "label": "竹影红杏",
+          "image": "assets/costume/C311/colors/04.png",
+          "thumbnail": "assets/costume/C311/colors/04-thumb.jpg"
+        },
+        {
+          "label": "玉兰夜雨",
+          "image": "assets/costume/C311/colors/05.png",
+          "thumbnail": "assets/costume/C311/colors/05-thumb.jpg"
+        }
+      ],
+      "views": {
+        "front": "assets/costume/C311/front.png"
+      }
     }
   ]
 }

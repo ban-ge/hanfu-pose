@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check catalog integrity and referenced PNGs, not image or historical accuracy."""
 import json
+import re
 import struct
 from pathlib import Path
 
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 items = json.loads((ROOT / 'data/catalog.json').read_text())['items']
 catalog = {item['id']: item for item in items}
 assert len(catalog) == len(items), 'Duplicate catalog IDs'
+assert len({item['display_code'] for item in items}) == len(items), 'Duplicate display codes'
 expected_files = set()
 
 
@@ -47,6 +49,10 @@ for index in ('garment', 'head', 'pose'):
             angles = {'front'}
         assert set(files) == angles and len(set(files.values())) == len(angles), ident
         entry = catalog[ident]
+        if index == 'garment':
+            assert entry.get('season_scope') or entry.get('seasons'), (ident, 'missing season')
+        if index != 'pose':
+            assert not re.search(r'four.view|2 ?[x×] ?2|四视图|四面图', entry.get('prompt', ''), re.I), ident
         views = {key: path for key, path in files.items() if not key.startswith('example')}
         assert entry['view_files'] == views and entry['image'] == views['front'], ident
         for key, value in item.items():
@@ -54,6 +60,11 @@ for index in ('garment', 'head', 'pose'):
                 assert entry.get(key) == value, (ident, key)
         if index == 'pose':
             assert (entry['example'], entry['exampleFull']) == (files['example'], files['example-full']), ident
+            for original in views.values():
+                for suffix, size in (('thumb', (90, 160)), ('preview', (360, 640))):
+                    derived = original.removesuffix('.jpg') + '-' + suffix + '.jpg'
+                    assert image_size(ROOT / derived) == size, derived
+                    expected_files.add(derived)
         if 'colorways' in item:
             colors = item['colorways']
             assert colors[0]['image'] == views['front'], ident

@@ -4,6 +4,7 @@ export type Colorway = { label: string; image: string; thumbnail: string; recolo
 export type ReferenceItem = {
   id: string;
   display_code: string;
+  isNew?: boolean;
   kind: Kind;
   name: string;
   era: string;
